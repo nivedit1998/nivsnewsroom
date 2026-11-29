@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:02:52.471Z",
+  "generatedAt": "2026-11-29T17:01:48.076Z",
   "bullets": [
     {
       "text": "**Scaling AI infrastructure multi-core hollow-core** - (rcrwireless.com) Scaling AI infrastructure with multi-core and hollow-core fiber (Reader Forum)",
@@ -10,16 +10,16 @@
       "url": "https://rcrwireless.com/20261124/ai/eredcap-esim-legacy-iot-ai-ready"
     },
     {
-      "text": "**New research shows 6GHz Wi-Fi** - (rcrwireless.com) New research shows 6GHz Wi-Fi is growing fast (Analyst Angle)",
-      "url": "https://rcrwireless.com/20261125/analyst-angle/new-research-shows-6ghz-wi-fi-is-growing-fast-analyst-angle"
-    },
-    {
       "text": "**Ericsson demos counter-drone air-defense systems** - (totaltele.com) Ericsson demos counter-drone and air-defense systems over 5G",
       "url": "https://totaltele.com/ericsson-demos-counter-drone-and-air-defense-systems-over-5g/"
     },
     {
-      "text": "**ISAC 5G version 6G trick** - (rcrwireless.com) ISAC, and the (5G version of the) 6G trick to make networks see",
-      "url": "https://rcrwireless.com/20261126/6g/isac-and-the-5g-version-of-the-6g-trick-to-make-networks-see"
+      "text": "**GSMA Innovation Forum Hangzhou Explores** - (gsma.com) GSMA Innovation Forum in Hangzhou Explores How AI Is Becoming Embedded Across Devices, Robots and Industry",
+      "url": "https://www.gsma.com/newsroom/press-release/gsma-innovation-forum-in-hangzhou-explores-how-ai-is-becoming-embedded-across-devices-robots-and-industry/"
+    },
+    {
+      "text": "**World Communication Awards 2026 winners** - (totaltele.com) World Communication Awards 2026 winners announced!",
+      "url": "https://totaltele.com/world-communication-awards-2026-winners-announced/"
     }
   ],
   "promptVersion": "insights-v2",
@@ -27,9 +27,9 @@
   "contextUrls": [
     "https://rcrwireless.com/20261125/network-infrastructure/scaling-ai-infrastructure-with-multi-core-and-hollow-core-fiber-reader-forum",
     "https://rcrwireless.com/20261124/ai/eredcap-esim-legacy-iot-ai-ready",
-    "https://rcrwireless.com/20261125/analyst-angle/new-research-shows-6ghz-wi-fi-is-growing-fast-analyst-angle",
     "https://totaltele.com/ericsson-demos-counter-drone-and-air-defense-systems-over-5g/",
-    "https://rcrwireless.com/20261126/6g/isac-and-the-5g-version-of-the-6g-trick-to-make-networks-see"
+    "https://www.gsma.com/newsroom/press-release/gsma-innovation-forum-in-hangzhou-explores-how-ai-is-becoming-embedded-across-devices-robots-and-industry/",
+    "https://totaltele.com/world-communication-awards-2026-winners-announced/"
   ],
   "note": "fallback (summary generation error)"
 }

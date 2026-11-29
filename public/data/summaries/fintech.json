@@ -1,10 +1,6 @@
 {
-  "generatedAt": "2026-11-28T17:03:02.162Z",
+  "generatedAt": "2026-11-29T17:01:58.991Z",
   "bullets": [
-    {
-      "text": "**IRIS Handles 70 Greek Instant** - (thefintechtimes.com) IRIS Handles 70% of Greek Instant Payments as EuroPA Links Expand",
-      "url": "https://thefintechtimes.com/iris-handles-70-of-greek-instant-payments-as-europa-links-expand/"
-    },
     {
       "text": "**ADX Lists First Korean-Focused ETFs** - (thefintechtimes.com) ADX Lists First Korean-Focused ETFs in the Gulf Region",
       "url": "https://thefintechtimes.com/adx-lists-first-korean-focused-etfs-in-the-gulf-region/"
@@ -12,6 +8,10 @@
     {
       "text": "**Allica Bank Passes 100m Interest** - (thefintechtimes.com) Allica Bank Passes £100m Interest Milestone for SME Accounts",
       "url": "https://thefintechtimes.com/allica-bank-passes-100m-interest-milestone-for-sme-accounts/"
+    },
+    {
+      "text": "**Payment Device Security Can t** - (thefintechtimes.com) Payment Device Security Can’t be Someone Else’s Problem",
+      "url": "https://thefintechtimes.com/payment-device-security-cant-be-someone-elses-problem/"
     },
     {
       "text": "**FCA launches world-first platform giving** - (fca.org.uk) FCA launches world-first platform giving firms new insight into AI innovation",
@@ -22,13 +22,13 @@
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     }
   ],
-  "inputHash": "dfdb2fdf9b37c88443bea3aab79d0c51ed4ca800c01e0b1fa3871fc5d0b96fba",
+  "inputHash": "d11c2fb2c26c390f60bac26f316fe92b26edad993fe17326d4167efd7328ac76",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/iris-handles-70-of-greek-instant-payments-as-europa-links-expand/",
     "https://thefintechtimes.com/adx-lists-first-korean-focused-etfs-in-the-gulf-region/",
     "https://thefintechtimes.com/allica-bank-passes-100m-interest-milestone-for-sme-accounts/",
+    "https://thefintechtimes.com/payment-device-security-cant-be-someone-elses-problem/",
     "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
     "https://www.fca.org.uk/news/speeches/courage-change",
