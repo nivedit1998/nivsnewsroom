@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-11-29T17:01:37.632Z",
+  "generatedAt": "2026-11-30T21:33:13.811Z",
   "bullets": [
     {
-      "text": "**Muse safety debate continues AI** - (9to5mac.com) Muse safety debate continues as the AI agent rolls out in the UK",
-      "url": "https://9to5mac.com/2026/11/24/muse-safety-debate-continues-as-the-ai-agent-rolls-out-in-the-uk/"
+      "text": "**College Board says SAT test** - (theverge.com) The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
     },
     {
-      "text": "**Sakana AI s CEO says** - (techcrunch.com) Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      "text": "**OpenAI echoes Anthropic s call** - (techcrunch.com) OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "text": "**UK may ban smart glasses** - (9to5mac.com) UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
+      "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/"
     },
     {
       "text": "**FCC Approved Million SpaceX Satellites** - (cnet.com) The FCC Approved a Million SpaceX Satellites for Data Centers in Space",
       "url": "https://www.cnet.com/science/space/the-fcc-approved-a-million-spacex-satellites-for-data-centers-in-space/"
     },
     {
-      "text": "**Want buy your kid AI** - (techcrunch.com) Want to buy your kid an AI toy this Christmas? Not in New York",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
-    },
-    {
-      "text": "**Character AI mess underlines importance** - (9to5mac.com) The Character․AI mess underlines the importance of Apple’s approach to AI privacy",
-      "url": "https://9to5mac.com/2026/11/26/the-character%e2%80%a4ai-mess-underlines-the-importance-of-apples-approach-to-ai-privacy/"
+      "text": "**UK says cyberattack pensions department** - (techcrunch.com) UK says cyberattack on pensions department was ‘AI-enabled’",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://9to5mac.com/2026/11/24/muse-safety-debate-continues-as-the-ai-agent-rolls-out-in-the-uk/",
-    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
     "https://www.cnet.com/science/space/the-fcc-approved-a-million-spacex-satellites-for-data-centers-in-space/",
-    "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-    "https://9to5mac.com/2026/11/26/the-character%e2%80%a4ai-mess-underlines-the-importance-of-apples-approach-to-ai-privacy/"
+    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
   ],
   "note": "fallback (summary generation error)"
 }

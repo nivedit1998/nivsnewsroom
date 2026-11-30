@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-29T17:02:03.217Z",
+  "generatedAt": "2026-11-30T21:33:33.991Z",
   "bullets": [
     {
       "text": "**Accenture Completes Acquisition Cygni Expand** - (newsroom.accenture.com) Accenture Completes Acquisition of Cygni to Expand its Cloud First and Software Engineering Capabilities",
       "url": "https://newsroom.accenture.com/news/2021/accenture-completes-acquisition-of-cygni-to-expand-its-cloud-first-and-software-engineering-capabilities"
     },
     {
-      "text": "**Digital Fragmentation Poses Threat Businesses** - (newsroom.accenture.com) ‘Digital Fragmentation’ Poses Threat to Businesses’ Global Growth and Innovation According to Accenture Report",
-      "url": "https://newsroom.accenture.com/news/2017/digital-fragmentation-poses-threat-to-businesses-global-growth-and-innovation-according-to-accenture-report"
-    },
-    {
-      "text": "**RegTechs Join Accenture s FinTech** - (newsroom.accenture.com) RegTechs Join Accenture’s FinTech Innovation Lab London to Develop Solutions for Wave of Regulatory Challenges in 2018",
-      "url": "https://newsroom.accenture.com/news/2018/regtechs-join-accentures-fintech-innovation-lab-london-to-develop-solutions-for-wave-of-regulatory-challenges-in-2018"
-    },
-    {
       "text": "**Accenture Global Ventures Establish Strategic** - (newsroom.accenture.com) Accenture and Global Ventures Establish Strategic Partnership to Further Drive Middle East Innovation",
       "url": "https://newsroom.accenture.com/news/2021/accenture-and-global-ventures-establish-strategic-partnership-to-further-drive-middle-east-innovation"
+    },
+    {
+      "text": "**Volkswagen Group Accenture Form AI-Driven** - (newsroom.accenture.com) Volkswagen Group and Accenture to Form AI-Driven Engineering Joint Venture",
+      "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
+    },
+    {
+      "text": "**Auchan Retail Accenture Vusion Reinvent** - (newsroom.accenture.com) Auchan Retail, Accenture and Vusion Reinvent Everyday Store Operations with AI",
+      "url": "https://newsroom.accenture.com/news/2026/auchan-retail-accenture-and-vusion-reinvent-everyday-store-operations-with-ai"
     },
     {
       "text": "**Accenture Collaborates Oracle Transform Nickel** - (newsroom.accenture.com) Accenture Collaborates with Oracle to Transform Nickel Bank's Finance Functions",
@@ -26,9 +26,9 @@
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://newsroom.accenture.com/news/2021/accenture-completes-acquisition-of-cygni-to-expand-its-cloud-first-and-software-engineering-capabilities",
-    "https://newsroom.accenture.com/news/2017/digital-fragmentation-poses-threat-to-businesses-global-growth-and-innovation-according-to-accenture-report",
-    "https://newsroom.accenture.com/news/2018/regtechs-join-accentures-fintech-innovation-lab-london-to-develop-solutions-for-wave-of-regulatory-challenges-in-2018",
     "https://newsroom.accenture.com/news/2021/accenture-and-global-ventures-establish-strategic-partnership-to-further-drive-middle-east-innovation",
+    "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture",
+    "https://newsroom.accenture.com/news/2026/auchan-retail-accenture-and-vusion-reinvent-everyday-store-operations-with-ai",
     "https://newsroom.accenture.com/news/2020/accenture-collaborates-with-oracle-to-transform-nickel-banks-finance-functions"
   ],
   "note": "fallback (summary generation error)"

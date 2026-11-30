@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-11-29T17:01:58.991Z",
+  "generatedAt": "2026-11-30T21:33:30.641Z",
   "bullets": [
     {
-      "text": "**ADX Lists First Korean-Focused ETFs** - (thefintechtimes.com) ADX Lists First Korean-Focused ETFs in the Gulf Region",
-      "url": "https://thefintechtimes.com/adx-lists-first-korean-focused-etfs-in-the-gulf-region/"
-    },
-    {
-      "text": "**Allica Bank Passes 100m Interest** - (thefintechtimes.com) Allica Bank Passes £100m Interest Milestone for SME Accounts",
-      "url": "https://thefintechtimes.com/allica-bank-passes-100m-interest-milestone-for-sme-accounts/"
-    },
-    {
-      "text": "**Payment Device Security Can t** - (thefintechtimes.com) Payment Device Security Can’t be Someone Else’s Problem",
-      "url": "https://thefintechtimes.com/payment-device-security-cant-be-someone-elses-problem/"
+      "text": "**It wasn t me quiet** - (thefintechtimes.com) “It wasn’t me”: the quiet cost of first-party fraud for UK banks",
+      "url": "https://thefintechtimes.com/it-wasnt-me-the-quiet-cost-of-first-party-fraud-for-uk-banks/"
     },
     {
       "text": "**FCA launches world-first platform giving** - (fca.org.uk) FCA launches world-first platform giving firms new insight into AI innovation",
       "url": "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation"
     },
     {
+      "text": "**Ebury Form3 Extend Partnership Canada** - (thefintechtimes.com) Ebury and Form3 Extend Partnership to Canada’s Real Time Rail",
+      "url": "https://thefintechtimes.com/ebury-and-form3-extend-partnership-to-canadas-real-time-rail/"
+    },
+    {
+      "text": "**EU Asia Banks Look Homeward** - (pymnts.com) EU and Asia Banks Look Homeward to Protect Customer Data",
+      "url": "https://www.pymnts.com/news/banking/2026/eu-and-asia-banks-look-homeward-to-protect-customer-data/"
+    },
+    {
       "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     }
   ],
-  "inputHash": "d11c2fb2c26c390f60bac26f316fe92b26edad993fe17326d4167efd7328ac76",
+  "inputHash": "506c773f3351c820945b898bb21f94a80dce0467bd864f6e2f205ae6e30d5283",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/adx-lists-first-korean-focused-etfs-in-the-gulf-region/",
-    "https://thefintechtimes.com/allica-bank-passes-100m-interest-milestone-for-sme-accounts/",
-    "https://thefintechtimes.com/payment-device-security-cant-be-someone-elses-problem/",
+    "https://thefintechtimes.com/it-wasnt-me-the-quiet-cost-of-first-party-fraud-for-uk-banks/",
     "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
+    "https://thefintechtimes.com/ebury-and-form3-extend-partnership-to-canadas-real-time-rail/",
+    "https://www.pymnts.com/news/banking/2026/eu-and-asia-banks-look-homeward-to-protect-customer-data/",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
+    "https://thefintechtimes.com/what-the-country-pavilions-at-singapore-fintech-festival-reveal/",
+    "https://www.paymentsdive.com/spons/card-not-present-fraud-is-evolving-is-payment-security-keeping-up/875011/",
+    "https://www.finextra.com/pressarticle/111807/visa-and-rally-team-on-fuel-and-fleet-payments-across-europe",
     "https://www.fca.org.uk/news/speeches/courage-change",
-    "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/",
-    "https://www.finextra.com/newsarticle/48831/intermex-sues-western-union-over-merger-agreement-termination",
-    "https://www.paymentsdive.com/news/cap-one-pursues-payments-modernization/875673/",
-    "https://www.finextra.com/newsarticle/48828/lloyds-app-goes-down"
+    "https://www.finextra.com/pressarticle/111808/euronet-and-upgrade-partner-on-revolving-credit-programmes"
   ],
   "note": "fallback (summary generation error)"
 }
