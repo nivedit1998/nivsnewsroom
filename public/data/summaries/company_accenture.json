@@ -1,13 +1,9 @@
 {
-  "generatedAt": "2026-11-30T21:33:33.991Z",
+  "generatedAt": "2026-12-02T05:59:01.339Z",
   "bullets": [
     {
-      "text": "**Accenture Completes Acquisition Cygni Expand** - (newsroom.accenture.com) Accenture Completes Acquisition of Cygni to Expand its Cloud First and Software Engineering Capabilities",
-      "url": "https://newsroom.accenture.com/news/2021/accenture-completes-acquisition-of-cygni-to-expand-its-cloud-first-and-software-engineering-capabilities"
-    },
-    {
-      "text": "**Accenture Global Ventures Establish Strategic** - (newsroom.accenture.com) Accenture and Global Ventures Establish Strategic Partnership to Further Drive Middle East Innovation",
-      "url": "https://newsroom.accenture.com/news/2021/accenture-and-global-ventures-establish-strategic-partnership-to-further-drive-middle-east-innovation"
+      "text": "**Accenture Announce First-Quarter Fiscal 2027** - (newsroom.accenture.com) Accenture to Announce First-Quarter Fiscal 2027 Results",
+      "url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
     },
     {
       "text": "**Volkswagen Group Accenture Form AI-Driven** - (newsroom.accenture.com) Volkswagen Group and Accenture to Form AI-Driven Engineering Joint Venture",
@@ -18,18 +14,22 @@
       "url": "https://newsroom.accenture.com/news/2026/auchan-retail-accenture-and-vusion-reinvent-everyday-store-operations-with-ai"
     },
     {
-      "text": "**Accenture Collaborates Oracle Transform Nickel** - (newsroom.accenture.com) Accenture Collaborates with Oracle to Transform Nickel Bank's Finance Functions",
-      "url": "https://newsroom.accenture.com/news/2020/accenture-collaborates-with-oracle-to-transform-nickel-banks-finance-functions"
+      "text": "**Murata Accenture Collaborate Reinvent Manufacturing** - (newsroom.accenture.com) Murata and Accenture Collaborate to Reinvent Manufacturing with AI and Data",
+      "url": "https://newsroom.accenture.com/news/2026/murata-and-accenture-collaborate-to-reinvent-manufacturing-with-ai-and-data"
+    },
+    {
+      "text": "**Accenture Federal Services Partners Databricks** - (newsroom.accenture.com) Accenture Federal Services Partners with Databricks to Launch Lakehouse Lab to Deliver Mission-ready SI Across Government",
+      "url": "https://newsroom.accenture.com/news/2026/accenture-federal-services-partners-with-databricks-to-launch-lakehouse-lab-to-deliver-mission-ready-si-across-government"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://newsroom.accenture.com/news/2021/accenture-completes-acquisition-of-cygni-to-expand-its-cloud-first-and-software-engineering-capabilities",
-    "https://newsroom.accenture.com/news/2021/accenture-and-global-ventures-establish-strategic-partnership-to-further-drive-middle-east-innovation",
+    "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results",
     "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture",
     "https://newsroom.accenture.com/news/2026/auchan-retail-accenture-and-vusion-reinvent-everyday-store-operations-with-ai",
-    "https://newsroom.accenture.com/news/2020/accenture-collaborates-with-oracle-to-transform-nickel-banks-finance-functions"
+    "https://newsroom.accenture.com/news/2026/murata-and-accenture-collaborate-to-reinvent-manufacturing-with-ai-and-data",
+    "https://newsroom.accenture.com/news/2026/accenture-federal-services-partners-with-databricks-to-launch-lakehouse-lab-to-deliver-mission-ready-si-across-government"
   ],
   "note": "fallback (summary generation error)"
 }

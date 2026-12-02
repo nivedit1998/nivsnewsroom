@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:33:30.641Z",
+  "generatedAt": "2026-12-02T05:58:58.468Z",
   "bullets": [
     {
       "text": "**It wasn t me quiet** - (thefintechtimes.com) “It wasn’t me”: the quiet cost of first-party fraud for UK banks",
@@ -10,32 +10,32 @@
       "url": "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation"
     },
     {
+      "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
+      "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
+    },
+    {
       "text": "**Ebury Form3 Extend Partnership Canada** - (thefintechtimes.com) Ebury and Form3 Extend Partnership to Canada’s Real Time Rail",
       "url": "https://thefintechtimes.com/ebury-and-form3-extend-partnership-to-canadas-real-time-rail/"
     },
     {
-      "text": "**EU Asia Banks Look Homeward** - (pymnts.com) EU and Asia Banks Look Homeward to Protect Customer Data",
-      "url": "https://www.pymnts.com/news/banking/2026/eu-and-asia-banks-look-homeward-to-protect-customer-data/"
-    },
-    {
-      "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
-      "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
+      "text": "**UK Cyber Guidance Specialists Point** - (thefintechtimes.com) UK Cyber Guidance: Specialists Point to Identity and Cryptography",
+      "url": "https://thefintechtimes.com/uk-cyber-guidance-specialists-point-to-identity-and-cryptography/"
     }
   ],
-  "inputHash": "506c773f3351c820945b898bb21f94a80dce0467bd864f6e2f205ae6e30d5283",
+  "inputHash": "ca0d09cec074f2c984c87679e0c162fd9c54e1647e9d3ca0eafdcb1d08d8957b",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://thefintechtimes.com/it-wasnt-me-the-quiet-cost-of-first-party-fraud-for-uk-banks/",
     "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
-    "https://thefintechtimes.com/ebury-and-form3-extend-partnership-to-canadas-real-time-rail/",
-    "https://www.pymnts.com/news/banking/2026/eu-and-asia-banks-look-homeward-to-protect-customer-data/",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://thefintechtimes.com/what-the-country-pavilions-at-singapore-fintech-festival-reveal/",
+    "https://thefintechtimes.com/ebury-and-form3-extend-partnership-to-canadas-real-time-rail/",
+    "https://thefintechtimes.com/uk-cyber-guidance-specialists-point-to-identity-and-cryptography/",
     "https://www.paymentsdive.com/spons/card-not-present-fraud-is-evolving-is-payment-security-keeping-up/875011/",
-    "https://www.finextra.com/pressarticle/111807/visa-and-rally-team-on-fuel-and-fleet-payments-across-europe",
     "https://www.fca.org.uk/news/speeches/courage-change",
-    "https://www.finextra.com/pressarticle/111808/euronet-and-upgrade-partner-on-revolving-credit-programmes"
+    "https://www.finextra.com/pressarticle/111815/aracore-and-bloquo-explore-pix-linked-stablecoin-payments",
+    "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/",
+    "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments"
   ],
   "note": "fallback (summary generation error)"
 }

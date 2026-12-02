@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-11-30T21:33:13.811Z",
+  "generatedAt": "2026-12-02T05:57:41.493Z",
   "bullets": [
     {
-      "text": "**College Board says SAT test** - (theverge.com) The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+      "text": "**Once worth over 1B bankrupt** - (techcrunch.com) Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
     },
     {
-      "text": "**OpenAI echoes Anthropic s call** - (techcrunch.com) OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      "text": "**Google fixes Authenticator bug locked** - (techcrunch.com) Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+    },
+    {
+      "text": "**Anthropic seemed poised end privacy** - (theverge.com) Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+      "text": "**AI Labs Probably Haven t** - (cnet.com) AI Labs Probably Haven’t Cracked Bank Encryption Yet, Despite Rumors",
+      "url": "https://www.cnet.com/tech/ai-labs-anthropic-encryption-cryptography-rumors/"
     },
     {
       "text": "**UK may ban smart glasses** - (9to5mac.com) UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
       "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/"
-    },
-    {
-      "text": "**FCC Approved Million SpaceX Satellites** - (cnet.com) The FCC Approved a Million SpaceX Satellites for Data Centers in Space",
-      "url": "https://www.cnet.com/science/space/the-fcc-approved-a-million-spacex-satellites-for-data-centers-in-space/"
-    },
-    {
-      "text": "**UK says cyberattack pensions department** - (techcrunch.com) UK says cyberattack on pensions department was ‘AI-enabled’",
-      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
-    "https://www.cnet.com/science/space/the-fcc-approved-a-million-spacex-satellites-for-data-centers-in-space/",
-    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+    "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+    "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "https://www.cnet.com/tech/ai-labs-anthropic-encryption-cryptography-rumors/",
+    "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/"
   ],
   "note": "fallback (summary generation error)"
 }

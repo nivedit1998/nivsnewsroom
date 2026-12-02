@@ -1,35 +1,30 @@
 {
-  "generatedAt": "2026-11-30T21:33:18.550Z",
+  "generatedAt": "2026-12-02T05:57:50.663Z",
   "bullets": [
     {
-      "text": "**Scaling AI infrastructure multi-core hollow-core** - (rcrwireless.com) Scaling AI infrastructure with multi-core and hollow-core fiber (Reader Forum)",
-      "url": "https://rcrwireless.com/20261125/network-infrastructure/scaling-ai-infrastructure-with-multi-core-and-hollow-core-fiber-reader-forum"
-    },
-    {
-      "text": "**eRedCap eSIM move legacy IoT** - (rcrwireless.com) eRedCap and eSIM move legacy IoT toward AI-ready operations",
-      "url": "https://rcrwireless.com/20261124/ai/eredcap-esim-legacy-iot-ai-ready"
+      "text": "**HKT Huawei advance agentic operations** - (totaltele.com) HKT and Huawei advance agentic operations to deliver ultimate experiences for customers",
+      "url": "https://totaltele.com/hkt-and-huawei-advance-agentic-operations-to-deliver-ultimate-experiences-for-hvcs/"
     },
     {
       "text": "**Trusted Autonomous Intervention IOH showcases** - (totaltele.com) Trusted Autonomous Intervention: IOH showcases digital twin and agentic AI combination",
       "url": "https://totaltele.com/trusted-autonomous-intervention-ioh-showcases-digital-twin-and-agentic-ai-combination/"
     },
     {
-      "text": "**New research shows 6GHz Wi-Fi** - (rcrwireless.com) New research shows 6GHz Wi-Fi is growing fast (Analyst Angle)",
-      "url": "https://rcrwireless.com/20261125/analyst-angle/new-research-shows-6ghz-wi-fi-is-growing-fast-analyst-angle"
+      "text": "**Ericsson demos counter-drone air-defense systems** - (totaltele.com) Ericsson demos counter-drone and air-defense systems over 5G",
+      "url": "https://totaltele.com/ericsson-demos-counter-drone-and-air-defense-systems-over-5g/"
     },
     {
-      "text": "**China Telecom ZTE empower better** - (rcrwireless.com) China Telecom and ZTE empower better daily life with 5G-A and AI solutions",
-      "url": "https://rcrwireless.com/20261130/5g/china-telecom-zte-5g-a"
+      "text": "**World Communication Awards 2026 winners** - (totaltele.com) World Communication Awards 2026 winners announced!",
+      "url": "https://totaltele.com/world-communication-awards-2026-winners-announced/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://rcrwireless.com/20261125/network-infrastructure/scaling-ai-infrastructure-with-multi-core-and-hollow-core-fiber-reader-forum",
-    "https://rcrwireless.com/20261124/ai/eredcap-esim-legacy-iot-ai-ready",
+    "https://totaltele.com/hkt-and-huawei-advance-agentic-operations-to-deliver-ultimate-experiences-for-hvcs/",
     "https://totaltele.com/trusted-autonomous-intervention-ioh-showcases-digital-twin-and-agentic-ai-combination/",
-    "https://rcrwireless.com/20261125/analyst-angle/new-research-shows-6ghz-wi-fi-is-growing-fast-analyst-angle",
-    "https://rcrwireless.com/20261130/5g/china-telecom-zte-5g-a"
+    "https://totaltele.com/ericsson-demos-counter-drone-and-air-defense-systems-over-5g/",
+    "https://totaltele.com/world-communication-awards-2026-winners-announced/"
   ],
   "note": "fallback (summary generation error)"
 }
