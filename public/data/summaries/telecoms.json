@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-02T05:57:50.663Z",
+  "generatedAt": "2026-12-03T10:26:15.942Z",
   "bullets": [
+    {
+      "text": "**Verizon Boldyn switch 5G New** - (totaltele.com) Verizon and Boldyn switch on 5G in New York City Subway tunnels",
+      "url": "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/"
+    },
     {
       "text": "**HKT Huawei advance agentic operations** - (totaltele.com) HKT and Huawei advance agentic operations to deliver ultimate experiences for customers",
       "url": "https://totaltele.com/hkt-and-huawei-advance-agentic-operations-to-deliver-ultimate-experiences-for-hvcs/"
@@ -10,10 +14,6 @@
       "url": "https://totaltele.com/trusted-autonomous-intervention-ioh-showcases-digital-twin-and-agentic-ai-combination/"
     },
     {
-      "text": "**Ericsson demos counter-drone air-defense systems** - (totaltele.com) Ericsson demos counter-drone and air-defense systems over 5G",
-      "url": "https://totaltele.com/ericsson-demos-counter-drone-and-air-defense-systems-over-5g/"
-    },
-    {
       "text": "**World Communication Awards 2026 winners** - (totaltele.com) World Communication Awards 2026 winners announced!",
       "url": "https://totaltele.com/world-communication-awards-2026-winners-announced/"
     }
@@ -21,9 +21,9 @@
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/",
     "https://totaltele.com/hkt-and-huawei-advance-agentic-operations-to-deliver-ultimate-experiences-for-hvcs/",
     "https://totaltele.com/trusted-autonomous-intervention-ioh-showcases-digital-twin-and-agentic-ai-combination/",
-    "https://totaltele.com/ericsson-demos-counter-drone-and-air-defense-systems-over-5g/",
     "https://totaltele.com/world-communication-awards-2026-winners-announced/"
   ],
   "note": "fallback (summary generation error)"

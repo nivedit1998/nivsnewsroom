@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-02T05:57:41.493Z",
+  "generatedAt": "2026-12-03T10:26:04.578Z",
   "bullets": [
     {
-      "text": "**Once worth over 1B bankrupt** - (techcrunch.com) Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+      "text": "**OpenAI Giving More ChatGPT Subscribers** - (cnet.com) OpenAI Is Giving More ChatGPT Subscribers Access to Its Dots Agents",
+      "url": "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/"
     },
     {
-      "text": "**Google fixes Authenticator bug locked** - (techcrunch.com) Google fixes Authenticator bug that locked iPhone users out of their accounts",
-      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+      "text": "**Smartphone Companies Staring Down Double-Digit** - (cnet.com) Smartphone Companies Staring Down Double-Digit Drops Due to RAM Constraints",
+      "url": "https://www.cnet.com/tech/mobile/smartphone-companies-double-digit-drops-ramageddon/"
     },
     {
-      "text": "**Anthropic seemed poised end privacy** - (theverge.com) Anthropic seemed poised to end privacy — then its research dropped",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+      "text": "**You can now build apps** - (9to5mac.com) You can now build apps with AI coding agents in FileMaker Pro",
+      "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/"
     },
     {
-      "text": "**AI Labs Probably Haven t** - (cnet.com) AI Labs Probably Haven’t Cracked Bank Encryption Yet, Despite Rumors",
-      "url": "https://www.cnet.com/tech/ai-labs-anthropic-encryption-cryptography-rumors/"
+      "text": "**Security Bite November review spyware** - (9to5mac.com) Security Bite: November in review, from spyware on the App Store to Full Disk Access changes",
+      "url": "https://9to5mac.com/2026/12/02/security-bite-november-in-review-from-spyware-on-the-app-store-to-full-disk-access-changes/"
     },
     {
-      "text": "**UK may ban smart glasses** - (9to5mac.com) UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
-      "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/"
+      "text": "**AI legal startup Manifest buys** - (techcrunch.com) AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-    "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-    "https://www.cnet.com/tech/ai-labs-anthropic-encryption-cryptography-rumors/",
-    "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/"
+    "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/",
+    "https://www.cnet.com/tech/mobile/smartphone-companies-double-digit-drops-ramageddon/",
+    "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
+    "https://9to5mac.com/2026/12/02/security-bite-november-in-review-from-spyware-on-the-app-store-to-full-disk-access-changes/",
+    "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
   ],
   "note": "fallback (summary generation error)"
 }
