@@ -1,9 +1,17 @@
 {
-  "generatedAt": "2026-12-03T10:26:04.578Z",
+  "generatedAt": "2026-12-04T17:11:47.609Z",
   "bullets": [
     {
-      "text": "**OpenAI Giving More ChatGPT Subscribers** - (cnet.com) OpenAI Is Giving More ChatGPT Subscribers Access to Its Dots Agents",
-      "url": "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/"
+      "text": "**most important indicator AI hasn** - (techcrunch.com) The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    },
+    {
+      "text": "**DoorDash systems hacked using automated** - (theverge.com) DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    },
+    {
+      "text": "**Data centers startups face big** - (techcrunch.com) Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
     },
     {
       "text": "**Smartphone Companies Staring Down Double-Digit** - (cnet.com) Smartphone Companies Staring Down Double-Digit Drops Due to RAM Constraints",
@@ -12,24 +20,16 @@
     {
       "text": "**You can now build apps** - (9to5mac.com) You can now build apps with AI coding agents in FileMaker Pro",
       "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/"
-    },
-    {
-      "text": "**Security Bite November review spyware** - (9to5mac.com) Security Bite: November in review, from spyware on the App Store to Full Disk Access changes",
-      "url": "https://9to5mac.com/2026/12/02/security-bite-november-in-review-from-spyware-on-the-app-store-to-full-disk-access-changes/"
-    },
-    {
-      "text": "**AI legal startup Manifest buys** - (techcrunch.com) AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/",
+    "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
     "https://www.cnet.com/tech/mobile/smartphone-companies-double-digit-drops-ramageddon/",
-    "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
-    "https://9to5mac.com/2026/12/02/security-bite-november-in-review-from-spyware-on-the-app-store-to-full-disk-access-changes/",
-    "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
+    "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/"
   ],
   "note": "fallback (summary generation error)"
 }

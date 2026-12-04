@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:26:57.401Z",
+  "generatedAt": "2026-12-04T17:12:02.884Z",
   "bullets": [
     {
       "text": "**FCA launches world-first platform giving** - (fca.org.uk) FCA launches world-first platform giving firms new insight into AI innovation",
@@ -10,32 +10,32 @@
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     },
     {
-      "text": "**Technology Adoption Technology Creation Unicorn** - (thefintechtimes.com) ‘From Technology Adoption to Technology Creation’: Unicorn India Ventures’ Anil Joshi on Deep Tech, Fintech and the India to Gulf Corridor",
-      "url": "https://thefintechtimes.com/from-technology-adoption-to-technology-creation-unicorn-india-ventures-anil-joshi-on-deep-tech-fintech-and-the-india-to-gulf-corridor/"
-    },
-    {
-      "text": "**FCA Agentic AI Firm Still** - (thefintechtimes.com) FCA on Agentic AI: The Firm Still Answers for the Agent",
-      "url": "https://thefintechtimes.com/fca-on-agentic-ai-the-firm-still-answers-for-the-agent/"
-    },
-    {
       "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
       "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
+    },
+    {
+      "text": "**UK Businesses Back ESG Banking** - (thefintechtimes.com) UK Businesses Back ESG Banking but Put Affordability First, CRIF Finds",
+      "url": "https://thefintechtimes.com/uk-businesses-back-esg-banking-but-put-affordability-first-crif-finds"
+    },
+    {
+      "text": "**ACI Worldwide Aevi partner unify** - (finextra.com) ACI Worldwide and Aevi partner to unify online and in-store payment orchestration",
+      "url": "https://www.finextra.com/pressarticle/111868/aci-worldwide-and-aevi-partner-to-unify-online-and-in-store-payment-orchestration"
     }
   ],
-  "inputHash": "fdbd72e72063579219fa2f2d0ca97dbaa14eed259a5642af07443905d0c22834",
+  "inputHash": "572616f61de801bc1adb506baa08d33b2cf4455e615ec1828bf79931426f6889",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://thefintechtimes.com/from-technology-adoption-to-technology-creation-unicorn-india-ventures-anil-joshi-on-deep-tech-fintech-and-the-india-to-gulf-corridor/",
-    "https://thefintechtimes.com/fca-on-agentic-ai-the-firm-still-answers-for-the-agent/",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://thefintechtimes.com/ai-is-changing-the-role-of-payment-providers-are-we-thinking-big-enough/",
+    "https://thefintechtimes.com/uk-businesses-back-esg-banking-but-put-affordability-first-crif-finds",
+    "https://www.finextra.com/pressarticle/111868/aci-worldwide-and-aevi-partner-to-unify-online-and-in-store-payment-orchestration",
+    "https://thefintechtimes.com/connectpay-and-benefit-bridge-launch-greeces-first-ewa-platform",
+    "https://thefintechtimes.com/from-technology-adoption-to-technology-creation-unicorn-india-ventures-anil-joshi-on-deep-tech-fintech-and-the-india-to-gulf-corridor",
     "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/",
     "https://www.paymentsdive.com/spons/card-not-present-fraud-is-evolving-is-payment-security-keeping-up/875011/",
-    "https://www.finextra.com/newsarticle/48844/banco-do-brasil-partners-wise-platform-on-multi-currency-accounts-and-international-payments",
-    "https://www.finextra.com/pressarticle/111833/bravo-selects-mangopay-to-modernise-debt-repayments-with-wallets"
+    "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability"
   ],
   "note": "fallback (summary generation error)"
 }
