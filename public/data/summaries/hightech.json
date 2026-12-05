@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-04T17:11:47.609Z",
+  "generatedAt": "2026-12-05T17:21:16.056Z",
   "bullets": [
     {
-      "text": "**most important indicator AI hasn** - (techcrunch.com) The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+      "text": "**DoorDash Customers Face Another Data** - (cnet.com) DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame",
+      "url": "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/"
     },
     {
-      "text": "**DoorDash systems hacked using automated** - (theverge.com) DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      "text": "**Apple Work Claris brings AI** - (9to5mac.com) Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
+      "url": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/"
     },
     {
       "text": "**Data centers startups face big** - (techcrunch.com) Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
     },
     {
-      "text": "**Smartphone Companies Staring Down Double-Digit** - (cnet.com) Smartphone Companies Staring Down Double-Digit Drops Due to RAM Constraints",
-      "url": "https://www.cnet.com/tech/mobile/smartphone-companies-double-digit-drops-ramageddon/"
-    },
-    {
       "text": "**You can now build apps** - (9to5mac.com) You can now build apps with AI coding agents in FileMaker Pro",
       "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/"
+    },
+    {
+      "text": "**Gemini 4 Neon now available** - (9to5google.com) Gemini 4 Neon now available for AI Mode in Google Search",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/",
+    "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/",
     "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-    "https://www.cnet.com/tech/mobile/smartphone-companies-double-digit-drops-ramageddon/",
-    "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/"
+    "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
+    "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
   ],
   "note": "fallback (summary generation error)"
 }
