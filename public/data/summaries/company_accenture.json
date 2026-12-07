@@ -1,10 +1,6 @@
 {
-  "generatedAt": "2026-12-06T17:19:43.027Z",
+  "generatedAt": "2026-12-07T22:00:43.370Z",
   "bullets": [
-    {
-      "text": "**Accenture Announce First-Quarter Fiscal 2027** - (newsroom.accenture.com) Accenture to Announce First-Quarter Fiscal 2027 Results",
-      "url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
-    },
     {
       "text": "**Accenture Federal Services Reflection Partner** - (newsroom.accenture.com) Accenture Federal Services and Reflection Partner to Accelerate Sovereign, Open-Weight SI Across the U.S. Federal Government",
       "url": "https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government"
@@ -14,22 +10,16 @@
       "url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide"
     },
     {
-      "text": "**Volkswagen Group Accenture Form AI-Driven** - (newsroom.accenture.com) Volkswagen Group and Accenture to Form AI-Driven Engineering Joint Venture",
-      "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
-    },
-    {
-      "text": "**Auchan Retail Accenture Vusion Reinvent** - (newsroom.accenture.com) Auchan Retail, Accenture and Vusion Reinvent Everyday Store Operations with AI",
-      "url": "https://newsroom.accenture.com/news/2026/auchan-retail-accenture-and-vusion-reinvent-everyday-store-operations-with-ai"
+      "text": "**Murata Accenture Collaborate Reinvent Manufacturing** - (newsroom.accenture.com) Murata and Accenture Collaborate to Reinvent Manufacturing with AI and Data",
+      "url": "https://newsroom.accenture.com/news/2026/murata-and-accenture-collaborate-to-reinvent-manufacturing-with-ai-and-data"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results",
     "https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government",
     "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
-    "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture",
-    "https://newsroom.accenture.com/news/2026/auchan-retail-accenture-and-vusion-reinvent-everyday-store-operations-with-ai"
+    "https://newsroom.accenture.com/news/2026/murata-and-accenture-collaborate-to-reinvent-manufacturing-with-ai-and-data"
   ],
   "note": "fallback (summary generation error)"
 }

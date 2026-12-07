@@ -1,10 +1,6 @@
 {
-  "generatedAt": "2026-12-06T17:19:49.705Z",
+  "generatedAt": "2026-12-07T22:00:49.655Z",
   "bullets": [
-    {
-      "text": "**You can t build exit-ready** - (sage.com) You can’t build an exit-ready finance function six months before a sale",
-      "url": "https://www.sage.com/en-gb/blog/private-equity-exit-readiness/"
-    },
     {
       "text": "**Beyond brief How charge extra** - (sage.com) Beyond the brief: How to charge for extra work without damaging your client relationships",
       "url": "https://www.sage.com/en-gb/blog/hidden-hours-research-accountants-howto-charge-for-extra-work/"
@@ -17,7 +13,6 @@
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.sage.com/en-gb/blog/private-equity-exit-readiness/",
     "https://www.sage.com/en-gb/blog/hidden-hours-research-accountants-howto-charge-for-extra-work/",
     "https://www.sage.com/en-gb/blog/6-cyber-resilience-priorities-smbs/"
   ],

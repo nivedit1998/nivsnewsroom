@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-06T17:19:40.978Z",
+  "generatedAt": "2026-12-07T22:00:40.984Z",
   "bullets": [
     {
-      "text": "**FCA launches world-first platform giving** - (fca.org.uk) FCA launches world-first platform giving firms new insight into AI innovation",
-      "url": "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation"
+      "text": "**KICB brings payments processing in-house** - (thefintechtimes.com) KICB brings payments processing in-house on Compass Plus TranzAxis",
+      "url": "https://thefintechtimes.com/banking/kicb-brings-payments-processing-house-compass-plus-tranzaxis"
+    },
+    {
+      "text": "**Canada s Interac hit AI-assisted** - (finextra.com) Canada's Interac hit by AI-assisted security incident",
+      "url": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident"
+    },
+    {
+      "text": "**MoneyHash Paystack link up ease** - (thefintechtimes.com) MoneyHash and Paystack link up to ease multi-market African payments",
+      "url": "https://thefintechtimes.com/payments/moneyhash-and-paystack-link-ease-multi-market-african-payments"
+    },
+    {
+      "text": "**Chainalysis Pays 100 Million Blockchain** - (pymnts.com) Chainalysis Pays $100 Million for Blockchain Firm Gen Labs",
+      "url": "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/"
     },
     {
       "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
-    },
-    {
-      "text": "**UK Businesses Back ESG Banking** - (thefintechtimes.com) UK Businesses Back ESG Banking but Put Affordability First, CRIF Finds",
-      "url": "https://thefintechtimes.com/uk-businesses-back-esg-banking-but-put-affordability-first-crif-finds"
-    },
-    {
-      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
-      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
-    },
-    {
-      "text": "**ACI Worldwide Aevi partner unify** - (finextra.com) ACI Worldwide and Aevi partner to unify online and in-store payment orchestration",
-      "url": "https://www.finextra.com/pressarticle/111868/aci-worldwide-and-aevi-partner-to-unify-online-and-in-store-payment-orchestration"
     }
   ],
-  "inputHash": "33c71a2eb15cb14f46b46ec32e0faeb020599f956fbbd399eccf9e5e088144bf",
+  "inputHash": "ff0818f8a0713038343159c6d33502028e7eed45e26b590757ce8144fb3b83ae",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
+    "https://thefintechtimes.com/banking/kicb-brings-payments-processing-house-compass-plus-tranzaxis",
+    "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident",
+    "https://thefintechtimes.com/payments/moneyhash-and-paystack-link-ease-multi-market-african-payments",
+    "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://thefintechtimes.com/uk-businesses-back-esg-banking-but-put-affordability-first-crif-finds",
+    "https://thefintechtimes.com/payments/nayax-and-digital-garage-bring-cashless-payments-japan-arcades",
+    "https://www.finextra.com/pressarticle/111873/redberry-launches-insurance-for-payments-ai-agents",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://www.finextra.com/pressarticle/111868/aci-worldwide-and-aevi-partner-to-unify-online-and-in-store-payment-orchestration",
-    "https://thefintechtimes.com/connectpay-and-benefit-bridge-launch-greeces-first-ewa-platform",
-    "https://thefintechtimes.com/from-technology-adoption-to-technology-creation-unicorn-india-ventures-anil-joshi-on-deep-tech-fintech-and-the-india-to-gulf-corridor",
-    "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/",
-    "https://www.paymentsdive.com/spons/card-not-present-fraud-is-evolving-is-payment-security-keeping-up/875011/",
-    "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability"
+    "https://www.pymnts.com/news/artificial-intelligence/2026/the-vibe-coding-boom-has-its-first-casualties/",
+    "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/"
   ],
   "note": "fallback (summary generation error)"
 }

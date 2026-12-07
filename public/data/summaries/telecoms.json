@@ -1,20 +1,15 @@
 {
-  "generatedAt": "2026-12-06T17:19:11.515Z",
+  "generatedAt": "2026-12-07T22:00:34.354Z",
   "bullets": [
     {
       "text": "**Verizon Boldyn switch 5G New** - (totaltele.com) Verizon and Boldyn switch on 5G in New York City Subway tunnels",
       "url": "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/"
-    },
-    {
-      "text": "**Trusted Autonomous Intervention IOH showcases** - (totaltele.com) Trusted Autonomous Intervention: IOH showcases digital twin and agentic AI combination",
-      "url": "https://totaltele.com/trusted-autonomous-intervention-ioh-showcases-digital-twin-and-agentic-ai-combination/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/",
-    "https://totaltele.com/trusted-autonomous-intervention-ioh-showcases-digital-twin-and-agentic-ai-combination/"
+    "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/"
   ],
   "note": "fallback (summary generation error)"
 }
