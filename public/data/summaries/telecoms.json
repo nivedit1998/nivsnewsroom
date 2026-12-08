@@ -1,15 +1,20 @@
 {
-  "generatedAt": "2026-12-07T22:00:34.354Z",
+  "generatedAt": "2026-12-08T20:40:04.088Z",
   "bullets": [
     {
       "text": "**Verizon Boldyn switch 5G New** - (totaltele.com) Verizon and Boldyn switch on 5G in New York City Subway tunnels",
       "url": "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/"
+    },
+    {
+      "text": "**Mismanaged inventory leaving telcos data** - (totaltele.com) Mismanaged inventory leaving telcos and data centres with costly blind spots",
+      "url": "https://totaltele.com/mismanaged-inventory-leaving-telcos-and-data-centres-with-costly-blind-spots/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/"
+    "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/",
+    "https://totaltele.com/mismanaged-inventory-leaving-telcos-and-data-centres-with-costly-blind-spots/"
   ],
   "note": "fallback (summary generation error)"
 }

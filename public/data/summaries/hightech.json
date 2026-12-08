@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-07T22:00:28.999Z",
+  "generatedAt": "2026-12-08T20:39:49.614Z",
   "bullets": [
     {
-      "text": "**DoorDash Customers Face Another Data** - (cnet.com) DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame",
-      "url": "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/"
+      "text": "**If you ve ever used** - (9to5google.com) If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
+      "url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/"
     },
     {
-      "text": "**Nvidia s secret deal Beijing** - (techcrunch.com) Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      "text": "**Meta s New Muse Ember** - (cnet.com) Meta’s New Muse Ember Model Is for Token-Strained AI Developers",
+      "url": "https://www.cnet.com/tech/services-and-software/meta-muse-ember-1-1-news/"
     },
     {
-      "text": "**DoorDash data breach leaks over** - (techcrunch.com) DoorDash data breach leaks over 273M users’ addresses",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+      "text": "**LG s new Apple Home** - (9to5mac.com) LG’s new Apple Home indoor camera does something clever to protect your privacy",
+      "url": "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/"
     },
     {
-      "text": "**Google Antigravity resets Gemini quota** - (9to5google.com) Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
-      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
+      "text": "**Canva Betting Agentic AI Future** - (cnet.com) Canva Is Betting Agentic AI Is the Future of Its Graphic Design",
+      "url": "https://www.cnet.com/tech/services-and-software/canva-is-betting-agentic-ai-is-the-future-of-its-graphic-design/"
     },
     {
-      "text": "**Apple Work Claris brings AI** - (9to5mac.com) Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
-      "url": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/"
+      "text": "**Inco AI wants speed up** - (techcrunch.com) Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/",
-    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-    "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
-    "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/"
+    "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
+    "https://www.cnet.com/tech/services-and-software/meta-muse-ember-1-1-news/",
+    "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/",
+    "https://www.cnet.com/tech/services-and-software/canva-is-betting-agentic-ai-is-the-future-of-its-graphic-design/",
+    "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
   ],
   "note": "fallback (summary generation error)"
 }

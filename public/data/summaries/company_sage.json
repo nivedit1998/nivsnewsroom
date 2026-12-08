@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-07T22:00:49.655Z",
+  "generatedAt": "2026-12-08T20:40:20.039Z",
   "bullets": [
+    {
+      "text": "**Tax code notices going digital** - (sage.com) Tax code notices are going digital: What you need to know",
+      "url": "https://www.sage.com/en-gb/blog/tax-code-notices-hmrc/"
+    },
     {
       "text": "**Beyond brief How charge extra** - (sage.com) Beyond the brief: How to charge for extra work without damaging your client relationships",
       "url": "https://www.sage.com/en-gb/blog/hidden-hours-research-accountants-howto-charge-for-extra-work/"
@@ -13,6 +17,7 @@
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://www.sage.com/en-gb/blog/tax-code-notices-hmrc/",
     "https://www.sage.com/en-gb/blog/hidden-hours-research-accountants-howto-charge-for-extra-work/",
     "https://www.sage.com/en-gb/blog/6-cyber-resilience-priorities-smbs/"
   ],

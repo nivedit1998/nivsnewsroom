@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-07T22:00:40.984Z",
+  "generatedAt": "2026-12-08T20:40:11.943Z",
   "bullets": [
     {
-      "text": "**KICB brings payments processing in-house** - (thefintechtimes.com) KICB brings payments processing in-house on Compass Plus TranzAxis",
-      "url": "https://thefintechtimes.com/banking/kicb-brings-payments-processing-house-compass-plus-tranzaxis"
-    },
-    {
-      "text": "**Canada s Interac hit AI-assisted** - (finextra.com) Canada's Interac hit by AI-assisted security incident",
-      "url": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident"
-    },
-    {
-      "text": "**MoneyHash Paystack link up ease** - (thefintechtimes.com) MoneyHash and Paystack link up to ease multi-market African payments",
-      "url": "https://thefintechtimes.com/payments/moneyhash-and-paystack-link-ease-multi-market-african-payments"
-    },
-    {
-      "text": "**Chainalysis Pays 100 Million Blockchain** - (pymnts.com) Chainalysis Pays $100 Million for Blockchain Firm Gen Labs",
-      "url": "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/"
+      "text": "**Fire launches Sepa instant payments** - (finextra.com) Fire launches Sepa instant payments",
+      "url": "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments"
     },
     {
       "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
+    },
+    {
+      "text": "**AI could speed up financial** - (thefintechtimes.com) AI could speed up financial exclusion, warn UK lending leaders",
+      "url": "https://thefintechtimes.com/lending/ai-could-speed-financial-exclusion-warn-uk-lending-leaders"
+    },
+    {
+      "text": "**Visa Airwallex Launch Commercial Payment** - (pymnts.com) Visa and Airwallex Launch Commercial Payment Solutions for Logistics Businesses",
+      "url": "https://www.pymnts.com/shipping/2026/visa-and-airwallex-launch-commercial-payment-solutions-for-logistics-businesses/"
+    },
+    {
+      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
+      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
     }
   ],
-  "inputHash": "ff0818f8a0713038343159c6d33502028e7eed45e26b590757ce8144fb3b83ae",
+  "inputHash": "3f00692bcde8dca6dfaead5d9160e91f516885b581b6e3ee098e6d53c8a70f86",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/banking/kicb-brings-payments-processing-house-compass-plus-tranzaxis",
-    "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident",
-    "https://thefintechtimes.com/payments/moneyhash-and-paystack-link-ease-multi-market-african-payments",
-    "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/",
+    "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://thefintechtimes.com/payments/nayax-and-digital-garage-bring-cashless-payments-japan-arcades",
-    "https://www.finextra.com/pressarticle/111873/redberry-launches-insurance-for-payments-ai-agents",
+    "https://thefintechtimes.com/lending/ai-could-speed-financial-exclusion-warn-uk-lending-leaders",
+    "https://www.pymnts.com/shipping/2026/visa-and-airwallex-launch-commercial-payment-solutions-for-logistics-businesses/",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://www.pymnts.com/news/artificial-intelligence/2026/the-vibe-coding-boom-has-its-first-casualties/",
+    "https://thefintechtimes.com/payments/wise-launches-multi-currency-account-uae-after-central-bank-approval",
+    "https://www.finextra.com/pressarticle/111895/pliant-and-sabre-bring-virtual-card-payments-to-us-travel-market",
+    "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
+    "https://www.pymnts.com/news/investment-tracker/2026/silq-raises-43-million-to-help-saudi-manufacturers-access-working-capital/",
     "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/"
   ],
   "note": "fallback (summary generation error)"

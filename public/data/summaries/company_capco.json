@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T22:00:46.483Z",
+  "generatedAt": "2026-12-08T20:40:17.177Z",
   "bullets": [
     {
-      "text": "**Capco announces Abhijit Akhawe Partner** - (capco.com) Capco announces Abhijit Akhawe as Partner & UK Technology, Data & AI Lead for Capital Markets",
-      "url": "https://www.capco.com/about-us/newsroom-and-media/abhijit-akhawe-new-capital-markets-partner"
+      "text": "**Capco announced Anthony Wolf Benelux** - (capco.com) Capco announced Anthony Wolf as Benelux Partner",
+      "url": "https://www.capco.com/about-us/newsroom-and-media/wolf-anthony-benelux-partner"
     },
     {
       "text": "**Capco named Best European Consultancy** - (capco.com) Capco named Best European Consultancy in Data Management for sixth consecutive year",
@@ -17,7 +17,7 @@
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.capco.com/about-us/newsroom-and-media/abhijit-akhawe-new-capital-markets-partner",
+    "https://www.capco.com/about-us/newsroom-and-media/wolf-anthony-benelux-partner",
     "https://www.capco.com/about-us/newsroom-and-media/capco-named-best-european-consultancy-in-data-management-for-sixth-consecutive-year",
     "https://www.capco.com/about-us/newsroom-and-media"
   ],
