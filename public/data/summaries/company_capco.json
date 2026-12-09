@@ -1,25 +1,15 @@
 {
-  "generatedAt": "2026-12-08T20:40:17.177Z",
+  "generatedAt": "2026-12-09T23:34:22.358Z",
   "bullets": [
     {
       "text": "**Capco announced Anthony Wolf Benelux** - (capco.com) Capco announced Anthony Wolf as Benelux Partner",
       "url": "https://www.capco.com/about-us/newsroom-and-media/wolf-anthony-benelux-partner"
-    },
-    {
-      "text": "**Capco named Best European Consultancy** - (capco.com) Capco named Best European Consultancy in Data Management for sixth consecutive year",
-      "url": "https://www.capco.com/about-us/newsroom-and-media/capco-named-best-european-consultancy-in-data-management-for-sixth-consecutive-year"
-    },
-    {
-      "text": "**Newsroom media** - (capco.com) Newsroom and media",
-      "url": "https://www.capco.com/about-us/newsroom-and-media"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.capco.com/about-us/newsroom-and-media/wolf-anthony-benelux-partner",
-    "https://www.capco.com/about-us/newsroom-and-media/capco-named-best-european-consultancy-in-data-management-for-sixth-consecutive-year",
-    "https://www.capco.com/about-us/newsroom-and-media"
+    "https://www.capco.com/about-us/newsroom-and-media/wolf-anthony-benelux-partner"
   ],
   "note": "fallback (summary generation error)"
 }

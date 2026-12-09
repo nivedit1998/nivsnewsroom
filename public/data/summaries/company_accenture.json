@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-08T20:40:14.362Z",
+  "generatedAt": "2026-12-09T23:34:19.643Z",
   "bullets": [
+    {
+      "text": "**Stellantis Transforms Global HR Workday** - (newsroom.accenture.com) Stellantis Transforms Global HR with Workday and Accenture",
+      "url": "https://newsroom.accenture.com/news/2026/stellantis-transforms-global-hr-with-workday-and-accenture"
+    },
     {
       "text": "**Accenture Federal Services Reflection Partner** - (newsroom.accenture.com) Accenture Federal Services and Reflection Partner to Accelerate Sovereign, Open-Weight SI Across the U.S. Federal Government",
       "url": "https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government"
-    },
-    {
-      "text": "**Accenture Jio Establish New Business** - (newsroom.accenture.com) Accenture and Jio to Establish a New Business to Bring Autonomy to Enterprises Worldwide",
-      "url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government",
-    "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide"
+    "https://newsroom.accenture.com/news/2026/stellantis-transforms-global-hr-with-workday-and-accenture",
+    "https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government"
   ],
   "note": "fallback (summary generation error)"
 }

@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-08T20:40:11.943Z",
+  "generatedAt": "2026-12-09T23:34:14.613Z",
   "bullets": [
     {
-      "text": "**Fire launches Sepa instant payments** - (finextra.com) Fire launches Sepa instant payments",
-      "url": "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments"
+      "text": "**Holiday BNPL use expands loan** - (paymentsdive.com) Holiday BNPL use expands loan juggling",
+      "url": "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/"
     },
     {
       "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     },
     {
-      "text": "**AI could speed up financial** - (thefintechtimes.com) AI could speed up financial exclusion, warn UK lending leaders",
-      "url": "https://thefintechtimes.com/lending/ai-could-speed-financial-exclusion-warn-uk-lending-leaders"
+      "text": "**OCC confirms national banks can** - (thefintechtimes.com) OCC confirms national banks can invest in fintech venture capital funds",
+      "url": "https://thefintechtimes.com/banking/occ-confirms-national-banks-can-invest-fintech-venture-capital-funds"
     },
     {
-      "text": "**Visa Airwallex Launch Commercial Payment** - (pymnts.com) Visa and Airwallex Launch Commercial Payment Solutions for Logistics Businesses",
-      "url": "https://www.pymnts.com/shipping/2026/visa-and-airwallex-launch-commercial-payment-solutions-for-logistics-businesses/"
+      "text": "**courage change** - (fca.org.uk) The courage to change",
+      "url": "https://www.fca.org.uk/news/speeches/courage-change"
     },
     {
       "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
       "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
     }
   ],
-  "inputHash": "3f00692bcde8dca6dfaead5d9160e91f516885b581b6e3ee098e6d53c8a70f86",
+  "inputHash": "9e933bbc8f00dc8423c8711a62acd190f4776e971712a8b302de252badf6397f",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments",
+    "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://thefintechtimes.com/lending/ai-could-speed-financial-exclusion-warn-uk-lending-leaders",
-    "https://www.pymnts.com/shipping/2026/visa-and-airwallex-launch-commercial-payment-solutions-for-logistics-businesses/",
+    "https://thefintechtimes.com/banking/occ-confirms-national-banks-can-invest-fintech-venture-capital-funds",
+    "https://www.fca.org.uk/news/speeches/courage-change",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://thefintechtimes.com/payments/wise-launches-multi-currency-account-uae-after-central-bank-approval",
-    "https://www.finextra.com/pressarticle/111895/pliant-and-sabre-bring-virtual-card-payments-to-us-travel-market",
+    "https://thefintechtimes.com/blockchain/openzeppelin-and-bitmine-open-source-tokenised-deposit-tools",
     "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
-    "https://www.pymnts.com/news/investment-tracker/2026/silq-raises-43-million-to-help-saudi-manufacturers-access-working-capital/",
-    "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/"
+    "https://www.paymentsdive.com/spons/payments-were-just-the-beginning-heres-what-comes-next-for-platforms/875815/",
+    "https://thefintechtimes.com/fintech/what-can-we-expect-fintech-2027-here-are-my-predictions",
+    "https://www.finextra.com/blogposting/33714/what-it-actually-takes-to-win-the-digital-wallet-race-at-the-infrastructure-layer"
   ],
   "note": "fallback (summary generation error)"
 }

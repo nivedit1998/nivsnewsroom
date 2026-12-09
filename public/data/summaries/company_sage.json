@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-08T20:40:20.039Z",
+  "generatedAt": "2026-12-09T23:34:24.836Z",
   "bullets": [
     {
       "text": "**Tax code notices going digital** - (sage.com) Tax code notices are going digital: What you need to know",
       "url": "https://www.sage.com/en-gb/blog/tax-code-notices-hmrc/"
     },
     {
-      "text": "**Beyond brief How charge extra** - (sage.com) Beyond the brief: How to charge for extra work without damaging your client relationships",
-      "url": "https://www.sage.com/en-gb/blog/hidden-hours-research-accountants-howto-charge-for-extra-work/"
+      "text": "**Surviving app overload How connected** - (sage.com) Surviving app overload: How connected software can simplify your business",
+      "url": "https://www.sage.com/en-gb/blog/accountant-apps-sifted-summit/"
     },
     {
-      "text": "**6 cyber resilience priorities SMBs** - (sage.com) 6 cyber resilience priorities for SMBs in the age of AI",
-      "url": "https://www.sage.com/en-gb/blog/6-cyber-resilience-priorities-smbs/"
+      "text": "**Beyond brief How charge extra** - (sage.com) Beyond the brief: How to charge for extra work without damaging your client relationships",
+      "url": "https://www.sage.com/en-gb/blog/hidden-hours-research-accountants-howto-charge-for-extra-work/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://www.sage.com/en-gb/blog/tax-code-notices-hmrc/",
-    "https://www.sage.com/en-gb/blog/hidden-hours-research-accountants-howto-charge-for-extra-work/",
-    "https://www.sage.com/en-gb/blog/6-cyber-resilience-priorities-smbs/"
+    "https://www.sage.com/en-gb/blog/accountant-apps-sifted-summit/",
+    "https://www.sage.com/en-gb/blog/hidden-hours-research-accountants-howto-charge-for-extra-work/"
   ],
   "note": "fallback (summary generation error)"
 }
