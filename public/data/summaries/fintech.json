@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-09T23:34:14.613Z",
+  "generatedAt": "2026-12-11T01:44:49.824Z",
   "bullets": [
+    {
+      "text": "**dLocal Hotmart add Kueski Pay** - (thefintechtimes.com) dLocal and Hotmart add Kueski Pay BNPL to Mexico checkout",
+      "url": "https://thefintechtimes.com/payments/dlocal-and-hotmart-add-kueski-pay-bnpl-mexico-checkout"
+    },
+    {
+      "text": "**ADFW 2026 day three Fintech** - (thefintechtimes.com) ADFW 2026 day three: Fintech Abu Dhabi turns ten as payments go 24/7",
+      "url": "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247"
+    },
     {
       "text": "**Holiday BNPL use expands loan** - (paymentsdive.com) Holiday BNPL use expands loan juggling",
       "url": "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/"
@@ -10,32 +18,24 @@
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     },
     {
-      "text": "**OCC confirms national banks can** - (thefintechtimes.com) OCC confirms national banks can invest in fintech venture capital funds",
-      "url": "https://thefintechtimes.com/banking/occ-confirms-national-banks-can-invest-fintech-venture-capital-funds"
-    },
-    {
-      "text": "**courage change** - (fca.org.uk) The courage to change",
-      "url": "https://www.fca.org.uk/news/speeches/courage-change"
-    },
-    {
-      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
-      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
+      "text": "**Broadridge tokenizes its own S&P** - (thefintechtimes.com) Broadridge tokenizes its own S&P 500 shares in equity pilot",
+      "url": "https://thefintechtimes.com/crypto-digital-assets/broadridge-tokenizes-its-own-sp-500-shares-equity-pilot"
     }
   ],
-  "inputHash": "9e933bbc8f00dc8423c8711a62acd190f4776e971712a8b302de252badf6397f",
+  "inputHash": "b20f359a0cb7173239adb6486a7a2f25b94eaa44733266ee5a98aeab5e575b80",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://thefintechtimes.com/payments/dlocal-and-hotmart-add-kueski-pay-bnpl-mexico-checkout",
+    "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247",
     "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://thefintechtimes.com/banking/occ-confirms-national-banks-can-invest-fintech-venture-capital-funds",
-    "https://www.fca.org.uk/news/speeches/courage-change",
+    "https://thefintechtimes.com/crypto-digital-assets/broadridge-tokenizes-its-own-sp-500-shares-equity-pilot",
+    "https://www.finextra.com/pressarticle/111928/lhv-bank-launches-agentic-payments-and-investing",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://thefintechtimes.com/blockchain/openzeppelin-and-bitmine-open-source-tokenised-deposit-tools",
-    "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
-    "https://www.paymentsdive.com/spons/payments-were-just-the-beginning-heres-what-comes-next-for-platforms/875815/",
-    "https://thefintechtimes.com/fintech/what-can-we-expect-fintech-2027-here-are-my-predictions",
-    "https://www.finextra.com/blogposting/33714/what-it-actually-takes-to-win-the-digital-wallet-race-at-the-infrastructure-layer"
+    "https://www.finextra.com/newsarticle/48885/paypal-brings-bnpl-options-to-apple-pay",
+    "https://www.finextra.com/pressarticle/111943/sovra-adds-moneygram-ramps-on-solana-to-expand-cash-access",
+    "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/"
   ],
   "note": "fallback (summary generation error)"
 }

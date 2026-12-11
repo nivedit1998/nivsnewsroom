@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:34:00.354Z",
+  "generatedAt": "2026-12-11T01:44:33.558Z",
   "bullets": [
     {
       "text": "**If you ve ever used** - (9to5google.com) If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
@@ -14,12 +14,12 @@
       "url": "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/"
     },
     {
-      "text": "**World Mechanics launches 30 million** - (techcrunch.com) World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+      "text": "**Google Antigravity resets Gemini quota** - (9to5google.com) Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
     },
     {
-      "text": "**Google launches its AI agent** - (techcrunch.com) As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+      "text": "**HomeView& 8217 s first big** - (theverge.com) The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
     }
   ],
   "promptVersion": "insights-v2",
@@ -28,8 +28,8 @@
     "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
     "https://www.cnet.com/tech/computing/hp-resurrects-the-elitepad-as-an-ai-first-business-tablet/",
     "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/",
-    "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+    "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
   ],
   "note": "fallback (summary generation error)"
 }
