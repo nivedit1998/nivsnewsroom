@@ -1,15 +1,20 @@
 {
-  "generatedAt": "2026-12-11T01:44:41.557Z",
+  "generatedAt": "2026-12-12T01:43:27.091Z",
   "bullets": [
     {
       "text": "**Verizon announces plans acquire Fidium** - (totaltele.com) Verizon announces plans to acquire Fidium for $6.5bn",
       "url": "https://totaltele.com/verizon-announces-plans-to-acquire-fidium-for-6-5bn/"
+    },
+    {
+      "text": "**BICS acquire French wholesale carrier** - (totaltele.com) BICS to acquire French wholesale carrier iBasis",
+      "url": "https://totaltele.com/bics-to-acquire-french-wholesale-carrier-ibasis/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://totaltele.com/verizon-announces-plans-to-acquire-fidium-for-6-5bn/"
+    "https://totaltele.com/verizon-announces-plans-to-acquire-fidium-for-6-5bn/",
+    "https://totaltele.com/bics-to-acquire-french-wholesale-carrier-ibasis/"
   ],
   "note": "fallback (summary generation error)"
 }

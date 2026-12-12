@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:44:49.824Z",
+  "generatedAt": "2026-12-12T01:43:34.871Z",
   "bullets": [
     {
       "text": "**dLocal Hotmart add Kueski Pay** - (thefintechtimes.com) dLocal and Hotmart add Kueski Pay BNPL to Mexico checkout",
@@ -10,32 +10,32 @@
       "url": "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247"
     },
     {
-      "text": "**Holiday BNPL use expands loan** - (paymentsdive.com) Holiday BNPL use expands loan juggling",
-      "url": "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/"
-    },
-    {
       "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     },
     {
-      "text": "**Broadridge tokenizes its own S&P** - (thefintechtimes.com) Broadridge tokenizes its own S&P 500 shares in equity pilot",
-      "url": "https://thefintechtimes.com/crypto-digital-assets/broadridge-tokenizes-its-own-sp-500-shares-equity-pilot"
+      "text": "**Holiday BNPL use expands loan** - (paymentsdive.com) Holiday BNPL use expands loan juggling",
+      "url": "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/"
+    },
+    {
+      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
+      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
     }
   ],
-  "inputHash": "b20f359a0cb7173239adb6486a7a2f25b94eaa44733266ee5a98aeab5e575b80",
+  "inputHash": "a4e1795c6a44c3abc8297ebbc9ab229bea6309c4ba19e913afc53d53db25c98f",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://thefintechtimes.com/payments/dlocal-and-hotmart-add-kueski-pay-bnpl-mexico-checkout",
     "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247",
-    "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://thefintechtimes.com/crypto-digital-assets/broadridge-tokenizes-its-own-sp-500-shares-equity-pilot",
-    "https://www.finextra.com/pressarticle/111928/lhv-bank-launches-agentic-payments-and-investing",
+    "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://www.finextra.com/newsarticle/48885/paypal-brings-bnpl-options-to-apple-pay",
-    "https://www.finextra.com/pressarticle/111943/sovra-adds-moneygram-ramps-on-solana-to-expand-cash-access",
-    "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/"
+    "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
+    "https://www.pymnts.com/transportation/travel-payments/2026/corporate-travel-challenges-the-fixed-spending-limit/",
+    "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
+    "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank",
+    "https://thefintechtimes.com/payments/why-unattended-payments-need-resilience-built"
   ],
   "note": "fallback (summary generation error)"
 }

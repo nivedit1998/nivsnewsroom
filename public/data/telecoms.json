@@ -7,7 +7,7 @@
     "snippet": "Verizon has announced their intent to acquire Fidium for $6.5 billion, confirming earlier rumors about a potential deal. The post Verizon announces plans to acquire Fidium for $6.5bn appeared first on Total Telecom.",
     "fullText": "M&amp;A\n\nVerizon has announced their intent to acquire Fidium for $6.5 billion, confirming earlier rumors about a potential deal.\n\nBy Brad Randall, Broadband Communities\n\nDecember 8, 2026\n\nVerizon has entered into a definitive agreement to acquire fiber provider Fidium for $6.5 billion.\n\nThe blockbuster deal was revealed to the public on December 7 as part of a broader announcement from Verizon detailing two strategic acquisitions: one involving Fidium and a second deal that will see Verizon acquire mid-band wireless spectrum licenses across 98 markets from Array Digital Infrastructure for $1.5 billion.\n\nVerizon CEO Dan Schulman said the acquisitions will give Verizon scale in high-demand regions and create an engine for sustainable growth.\n\n“Together, these moves reinforce our commitment to putting our customers first and serving more households, businesses, and public sector customers with the reliability and speed only Verizon can provide,” Schulman said.\n\nThe acquisition of Fidium will expand Verizon’s footprint by approximately 2 million total fiber passings, the company announced Monday.\n\nFidium currently has an established customer base in Maine, New Hampshire, Vermont, Texas, and California.\n\nBoth transactions remain subject to regulatory approvals and customary closing conditions, Verizon said.\n\nVerizon named some of the commercial hubs where their spectrum acquisition will bolster their wireless runway, naming Milwaukee, Oklahoma City, Tulsa, Omaha, Knoxville, Eugene, and Portland, Maine.\n\nGet this news in your inbox. Subscribe to the Broadband Communities newsletter!\n\nBroadband Communities Summit, co-located with Connected America, brings together the people responsible for planning, developing, building, managing, and future-proofing the nation’s digital infrastructure. It is the premier gathering for the connectivity and telecommunications sector, bringing the entire broadband supply chain together under one roof. Learn more about our 2027 event or book your tickets today.",
     "excerpt": "M&amp;A\n\nVerizon has announced their intent to acquire Fidium for $6.5 billion, confirming earlier rumors about a potential deal.",
-    "score": 4.769,
+    "score": 4.679,
     "groupSize": 1,
     "tags": [
       "high-impact"
@@ -18,7 +18,36 @@
       "impact": 1.1,
       "practicalValue": 0.75,
       "novelty": 0.25,
-      "recency": 0.7691938197916667,
+      "recency": 0.6792703729166667,
+      "authority": 0.1,
+      "ukRelevance": 0,
+      "crossSource": 0,
+      "penalties": 0,
+      "scoringVersion": "insights-v2",
+      "groupSize": 1,
+      "distinctSourceCount": 1
+    }
+  },
+  {
+    "title": "BICS to acquire French wholesale carrier iBasis",
+    "url": "https://totaltele.com/bics-to-acquire-french-wholesale-carrier-ibasis/",
+    "publishedAt": "2026-12-10T12:19:12.000+00:00",
+    "source": "totaltele.com",
+    "snippet": "The transaction creates value through scale benefits, cost synergies and enhanced operator networks, reinforcing BICS' position in the global connectivity market. The post BICS to acquire French wholesale carrier iBasis appeared first on Total Telecom.",
+    "fullText": "Press Release\n\nThe transaction creates value through scale benefits, cost synergies and enhanced operator networks, reinforcing BICS’ position in the global connectivity market.\n\nToday, BICS, a Proximus Global company, announces that it has reached an agreement to acquire 100% of iBASIS Group, a France-based international wholesale communications carrier, for an expected cash consideration of EUR 107 million. The transaction marks a major milestone in BICS’ strategy to strengthen its position in global connectivity, as presented at the Capital Markets Day in February 2026.\n\nA value-enhancing step in a consolidating market\n\nThe international wholesale communications market is undergoing structural consolidation. Traditional voice, mobility and messaging markets remain highly fragmented, making scale increasingly important to improve efficiency, strengthen competitiveness and deepen customer relationships.\n\nThe acquisition brings together two businesses with a long history of serving mobile operators, carriers and digital platforms. Both companies are active across voice, messaging, mobility, roaming and IoT services, with complementary customer relationships and geographic presence, while their infrastructure, platforms and operations offer significant integration potential. Bringing them together creates a larger, more resilient platform in each of these areas, which will increase volumes, reduce unit costs and strengthen BICS’ reach with operators worldwide. It also gives BICS more room to invest in innovation and to capture future growth opportunities as operators and digital businesses adapt to 5G, eSIM, IoT and new roaming models. For Proximus Group, the transaction is value-accretive, strengthening the underlying asset, which supports the strategic options available for Proximus Global going forward.\n\nFinancial details of the transaction\n\nBICS will offer the iBASIS shareholders a cash consideration of EUR 107 million, assuming a closing in mid-2027. The purchase price reflects the standalone value of the iBASIS Group, with reported EBITDA expected to be EUR 17.9 million for 2026, and the expected synergies. The EBITDA synergies are anticipated to reach an annual run rate of at least EUR 25 million, once fully implemented. These synergies stem from a mix of infrastructure, technology and operational efficiencies, which makes them both tangible and straightforward to implement. BICS has a proven track record of value-accretive merger transactions as it demonstrated with the acquisition of the Swisscom and MTN international wholesale business in 2005 and 2010.\n\nClosing is subject to customary regulatory conditions. Until then, both companies will continue to operate, pursue commercial opportunities and serve their customers independently.\n\n“The acquisition of iBASIS is a disciplined step for us at a time when the international communications market continues to consolidate. The two businesses run comparable platforms for mobile operators and carriers, which makes the synergies concrete and largely within our control. We will approach the integration with the same discipline BICS has successfully applied to previous acquisitions, with a clear focus on customer continuity and delivering the expected synergies. The combination lowers our unit costs, widens our reach with mobile operators and strengthens our ability to invest in mobility, IoT, network APIs and next-generation communications. It is a value-enhancing step for customers, partners and shareholders,” said Seckin Arikan, CEO of Proximus Global.\n\n“This transaction will drive increased value for BICS, while the value crystallization options for Proximus Global remain unchanged, in line with the strategy we announced. In the highly fragmented voice, mobility and messaging markets, scale is what makes the difference. BICS is a profitable business with a strong position, and the acquisition of iBASIS reinforces that position. The synergies are concrete and the combination prepares BICS for further growth, to the benefit of the company as well as its customers and partners,” said Stijn Bijnens, CEO of Proximus Group.",
+    "excerpt": "Press Release\n\nThe transaction creates value through scale benefits, cost synergies and enhanced operator networks, reinforcing BICS’ position in the global connectivity market.",
+    "score": 4.36,
+    "groupSize": 1,
+    "tags": [
+      "high-impact"
+    ],
+    "scoringVersion": "insights-v2",
+    "scoreBreakdown": {
+      "topicFit": 0.8,
+      "impact": 1.1,
+      "practicalValue": 0.35,
+      "novelty": 0.25,
+      "recency": 0.7597370447916667,
       "authority": 0.1,
       "ukRelevance": 0,
       "crossSource": 0,
