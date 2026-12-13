@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:20:28.611Z",
+  "generatedAt": "2026-12-13T23:57:34.911Z",
   "bullets": [
     {
       "text": "**Tax code notices going digital** - (sage.com) Tax code notices are going digital: What you need to know",
@@ -8,13 +8,18 @@
     {
       "text": "**Surviving app overload How connected** - (sage.com) Surviving app overload: How connected software can simplify your business",
       "url": "https://www.sage.com/en-gb/blog/accountant-apps-sifted-summit/"
+    },
+    {
+      "text": "**How turn popcorn passion into** - (sage.com) How to turn a popcorn passion into a scalable financial success",
+      "url": "https://www.sage.com/en-gb/blog/how-to-popcorn-business/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://www.sage.com/en-gb/blog/tax-code-notices-hmrc/",
-    "https://www.sage.com/en-gb/blog/accountant-apps-sifted-summit/"
+    "https://www.sage.com/en-gb/blog/accountant-apps-sifted-summit/",
+    "https://www.sage.com/en-gb/blog/how-to-popcorn-business/"
   ],
   "note": "fallback (summary generation error)"
 }

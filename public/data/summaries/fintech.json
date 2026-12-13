@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-13T00:20:19.497Z",
+  "generatedAt": "2026-12-13T23:57:26.225Z",
   "bullets": [
+    {
+      "text": "**Indian FinTech Navi Aims Rise** - (pymnts.com) Indian FinTech Navi Aims to Rise $323 Million With IPO",
+      "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/"
+    },
     {
       "text": "**dLocal Hotmart add Kueski Pay** - (thefintechtimes.com) dLocal and Hotmart add Kueski Pay BNPL to Mexico checkout",
       "url": "https://thefintechtimes.com/payments/dlocal-and-hotmart-add-kueski-pay-bnpl-mexico-checkout"
     },
     {
-      "text": "**ADFW 2026 day three Fintech** - (thefintechtimes.com) ADFW 2026 day three: Fintech Abu Dhabi turns ten as payments go 24/7",
-      "url": "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247"
+      "text": "**Equifax Finalizes 825 Million Mexican** - (pymnts.com) Equifax Finalizes $825 Million Mexican Credit Bureau Purchase",
+      "url": "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/"
     },
     {
       "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     },
     {
-      "text": "**Holiday BNPL use expands loan** - (paymentsdive.com) Holiday BNPL use expands loan juggling",
-      "url": "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/"
-    },
-    {
-      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
-      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
+      "text": "**ADFW 2026 day three Fintech** - (thefintechtimes.com) ADFW 2026 day three: Fintech Abu Dhabi turns ten as payments go 24/7",
+      "url": "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247"
     }
   ],
-  "inputHash": "a4e1795c6a44c3abc8297ebbc9ab229bea6309c4ba19e913afc53d53db25c98f",
+  "inputHash": "e8b2234a4bf864b394f806df3ae9a6f5a9954cac705e7a8df48f2fa6455f8ae8",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/",
     "https://thefintechtimes.com/payments/dlocal-and-hotmart-add-kueski-pay-bnpl-mexico-checkout",
-    "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247",
+    "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/",
+    "https://thefintechtimes.com/ai-ml/adfw-2026-day-three-fintech-abu-dhabi-turns-ten-payments-go-247",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
+    "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/",
     "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
-    "https://www.pymnts.com/transportation/travel-payments/2026/corporate-travel-challenges-the-fixed-spending-limit/",
     "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
-    "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank",
-    "https://thefintechtimes.com/payments/why-unattended-payments-need-resilience-built"
+    "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank"
   ],
-  "note": "cached (FinTech input unchanged)"
+  "note": "fallback (summary generation error)"
 }
