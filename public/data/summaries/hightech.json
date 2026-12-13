@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:43:20.408Z",
+  "generatedAt": "2026-12-13T00:20:06.601Z",
   "bullets": [
     {
       "text": "**If you ve ever used** - (9to5google.com) If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
@@ -10,16 +10,16 @@
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
     },
     {
-      "text": "**LG s new Apple Home** - (9to5mac.com) LG’s new Apple Home indoor camera does something clever to protect your privacy",
-      "url": "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/"
-    },
-    {
       "text": "**SpaceX-inspired heat pump startup raises** - (techcrunch.com) SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
     },
     {
       "text": "**Google Antigravity resets Gemini quota** - (9to5google.com) Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
       "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
+    },
+    {
+      "text": "**Researchers derailed AI cyberattacks video** - (theverge.com) Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     }
   ],
   "promptVersion": "insights-v2",
@@ -27,9 +27,9 @@
   "contextUrls": [
     "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
     "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/",
     "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
+    "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
   ],
   "note": "fallback (summary generation error)"
 }
