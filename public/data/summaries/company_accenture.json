@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T23:57:29.223Z",
+  "generatedAt": "2026-12-15T05:25:24.367Z",
   "bullets": [
     {
-      "text": "**Stellantis Transforms Global HR Workday** - (newsroom.accenture.com) Stellantis Transforms Global HR with Workday and Accenture",
-      "url": "https://newsroom.accenture.com/news/2026/stellantis-transforms-global-hr-with-workday-and-accenture"
+      "text": "**Most Large Organizations Lack Cybersecurity** - (newsroom.accenture.com) Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats, According to New Accenture Research",
+      "url": "https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://newsroom.accenture.com/news/2026/stellantis-transforms-global-hr-with-workday-and-accenture"
+    "https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research"
   ],
   "note": "fallback (summary generation error)"
 }

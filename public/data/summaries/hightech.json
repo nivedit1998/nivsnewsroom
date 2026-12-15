@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:57:14.859Z",
+  "generatedAt": "2026-12-15T05:25:02.951Z",
   "bullets": [
     {
       "text": "**If you ve ever used** - (9to5google.com) If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
@@ -10,12 +10,12 @@
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     },
     {
-      "text": "**SpaceX-inspired heat pump startup raises** - (techcrunch.com) SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      "text": "**iOS 27 4 will expand** - (9to5mac.com) iOS 27.4 will expand this Siri AI feature to more users, per leak",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/"
     },
     {
-      "text": "**Researchers derailed AI cyberattacks video** - (theverge.com) Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      "text": "**Antares Nuclear has raised 935M** - (techcrunch.com) Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
     },
     {
       "text": "**macOS 27 3 privacy indicators** - (9to5mac.com) macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
@@ -27,8 +27,8 @@
   "contextUrls": [
     "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
     "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/",
+    "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
     "https://9to5mac.com/2026/12/10/happy-hour-620/"
   ],
   "note": "fallback (summary generation error)"
