@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:50:41.048Z",
+  "generatedAt": "2026-12-16T19:02:10.606Z",
   "bullets": [
     {
       "text": "**Paid vs free payroll software** - (sage.com) Paid vs free payroll software: what you actually give up",
@@ -14,12 +14,12 @@
       "url": "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/"
     },
     {
-      "text": "**Self Assessment deadline 7 things** - (sage.com) Self Assessment deadline: 7 things to check right now",
-      "url": "https://www.sage.com/en-gb/blog/self-assessment-deadline-7-things-to-check-now/"
+      "text": "**What accounts receivable Definition examples** - (sage.com) What is accounts receivable? Definition and examples",
+      "url": "https://www.sage.com/en-gb/blog/what-is-accounts-receivable/"
     },
     {
-      "text": "**Payroll issues Common problems how** - (sage.com) Payroll issues: Common problems and how to fix them",
-      "url": "https://www.sage.com/en-gb/blog/payroll-issues/"
+      "text": "**What deferred income why does** - (sage.com) What is deferred income and why does it matter?",
+      "url": "https://www.sage.com/en-gb/blog/what-is-deferred-income/"
     }
   ],
   "promptVersion": "insights-v2",
@@ -28,8 +28,8 @@
     "https://www.sage.com/en-gb/blog/free-vs-paid-payroll-software/",
     "https://www.sage.com/en-gb/blog/switching-payroll-software-mid-tax-year/",
     "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/",
-    "https://www.sage.com/en-gb/blog/self-assessment-deadline-7-things-to-check-now/",
-    "https://www.sage.com/en-gb/blog/payroll-issues/"
+    "https://www.sage.com/en-gb/blog/what-is-accounts-receivable/",
+    "https://www.sage.com/en-gb/blog/what-is-deferred-income/"
   ],
   "note": "fallback (summary generation error)"
 }

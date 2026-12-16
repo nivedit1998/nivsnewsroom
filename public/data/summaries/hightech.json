@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-16T03:50:10.937Z",
+  "generatedAt": "2026-12-16T19:01:45.027Z",
   "bullets": [
     {
       "text": "**Allstate finally admits massive tech** - (techcrunch.com) Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
     },
     {
+      "text": "**Discord users today day check** - (9to5google.com) Discord users, today is the day to check on those scary new privacy settings",
+      "url": "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/"
+    },
+    {
+      "text": "**You can talk Muse Meta** - (theverge.com) You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    },
+    {
+      "text": "**Cognition acquires Zellic its second** - (techcrunch.com) Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
       "text": "**iOS 27 4 expands Siri** - (9to5mac.com) iOS 27.4 expands Siri AI voice customization to more users",
       "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/"
-    },
-    {
-      "text": "**New York Times reaches AI** - (theverge.com) The New York Times reaches AI licensing deal with Google",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-    },
-    {
-      "text": "**Freebuff raises 15M it bets** - (techcrunch.com) Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-    },
-    {
-      "text": "**first Mac minis built US** - (9to5mac.com) The first Mac minis built in the US are now shipping to customers",
-      "url": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/",
-    "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/"
+    "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/",
+    "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/"
   ],
   "note": "fallback (summary generation error)"
 }

@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-16T03:50:35.282Z",
+  "generatedAt": "2026-12-16T19:02:04.452Z",
   "bullets": [
+    {
+      "text": "**Accenture Acquire Global Security Experts** - (newsroom.accenture.com) Accenture to Acquire Global Security Experts in Japan",
+      "url": "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan"
+    },
     {
       "text": "**Accenture Acquires Indigo Consulting Expand** - (newsroom.accenture.com) Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
       "url": "https://newsroom.accenture.com/news/2026/accenture-acquires-indigo-consulting-to-expand-identity-cybersecurity-capabilities-in-canada"
@@ -13,6 +17,7 @@
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan",
     "https://newsroom.accenture.com/news/2026/accenture-acquires-indigo-consulting-to-expand-identity-cybersecurity-capabilities-in-canada",
     "https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research"
   ],

@@ -1,41 +1,39 @@
 {
-  "generatedAt": "2026-12-16T03:50:32.198Z",
+  "generatedAt": "2026-12-16T19:02:01.541Z",
   "bullets": [
     {
-      "text": "**Synapse Settlement Exposes Blind Spot** - (pymnts.com) Synapse Settlement Exposes a Blind Spot in FinTech Finance",
-      "url": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/"
+      "text": "**Hercle CrissCross link stablecoin rails** - (thefintechtimes.com) Hercle and CrissCross link stablecoin rails to Africa payouts",
+      "url": "https://thefintechtimes.com/payments/hercle-and-crisscross-link-stablecoin-rails-africa-payouts"
     },
     {
-      "text": "**New Zealand card payments set** - (thefintechtimes.com) New Zealand card payments set for steady growth to 2030, says GlobalData",
-      "url": "https://thefintechtimes.com/payments/new-zealand-card-payments-set-steady-growth-2030-says-globaldata"
-    },
-    {
-      "text": "**Chartwell buy 27 retirement residences** - (thefintechtimes.com) Chartwell to buy 27 retirement residences from PSP for C$2.55bn",
-      "url": "https://thefintechtimes.com/fintech/chartwell-buy-27-retirement-residences-psp-c255bn"
+      "text": "**New Global Index Rank Anti-Financial** - (thefintechtimes.com) New Global Index to Rank Anti-Financial Crime Tech Ecosystems",
+      "url": "https://thefintechtimes.com/regulation/new-global-index-rank-anti-financial-crime-tech-ecosystems"
     },
     {
       "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     },
     {
-      "text": "**Mukuru launches Account Card South** - (thefintechtimes.com) Mukuru launches Account and Card in South Africa",
-      "url": "https://thefintechtimes.com/banking/mukuru-launches-account-and-card-south-africa"
+      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
+      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
+    },
+    {
+      "text": "**Stop treating payments page bottom** - (paymentsdive.com) Stop treating the payments page as the bottom of the funnel",
+      "url": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/"
     }
   ],
-  "inputHash": "4cec80839f4b8ea2edb3146baa5de4f87f066206f14f630049fe1cdd9e8cb1bf",
+  "inputHash": "75b8bf17560dee2535a1cdc69ed9479dd0b55de65f6613c8f05e2f2fb9d22d6b",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/",
-    "https://thefintechtimes.com/payments/new-zealand-card-payments-set-steady-growth-2030-says-globaldata",
-    "https://thefintechtimes.com/fintech/chartwell-buy-27-retirement-residences-psp-c255bn",
+    "https://thefintechtimes.com/payments/hercle-and-crisscross-link-stablecoin-rails-africa-payouts",
+    "https://thefintechtimes.com/regulation/new-global-index-rank-anti-financial-crime-tech-ecosystems",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://thefintechtimes.com/banking/mukuru-launches-account-and-card-south-africa",
-    "https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/",
-    "https://www.finextra.com/pressarticle/111976/visa-tap-to-phone-surpasses-one-billion-transactions",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
     "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
-    "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/"
+    "https://thefintechtimes.com/crypto-digital-assets/m1x-global-what-sec-registration-changes-usdm1",
+    "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
+    "https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/"
   ],
   "note": "fallback (summary generation error)"
 }
