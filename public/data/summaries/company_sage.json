@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-15T05:25:29.625Z",
+  "generatedAt": "2026-12-16T03:50:41.048Z",
   "bullets": [
     {
-      "text": "**Tax code notices going digital** - (sage.com) Tax code notices are going digital: What you need to know",
-      "url": "https://www.sage.com/en-gb/blog/tax-code-notices-hmrc/"
+      "text": "**Paid vs free payroll software** - (sage.com) Paid vs free payroll software: what you actually give up",
+      "url": "https://www.sage.com/en-gb/blog/free-vs-paid-payroll-software/"
+    },
+    {
+      "text": "**Switching payroll software mid-year without** - (sage.com) Switching payroll software mid-year without losing your YTD figures",
+      "url": "https://www.sage.com/en-gb/blog/switching-payroll-software-mid-tax-year/"
+    },
+    {
+      "text": "**Signs you ve outgrown payroll** - (sage.com) Signs you’ve outgrown payroll software",
+      "url": "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/"
     },
     {
       "text": "**Self Assessment deadline 7 things** - (sage.com) Self Assessment deadline: 7 things to check right now",
       "url": "https://www.sage.com/en-gb/blog/self-assessment-deadline-7-things-to-check-now/"
     },
     {
-      "text": "**you overlooking Self Assessment expenses** - (sage.com) Are you overlooking Self Assessment expenses? Here are 15 hidden examples",
-      "url": "https://www.sage.com/en-gb/blog/15-hidden-self-assessment-expenses/"
-    },
-    {
-      "text": "**Surviving app overload How connected** - (sage.com) Surviving app overload: How connected software can simplify your business",
-      "url": "https://www.sage.com/en-gb/blog/accountant-apps-sifted-summit/"
-    },
-    {
-      "text": "**How file Self Assessment tax** - (sage.com) How to file a Self Assessment tax return online: A step-by-step guide",
-      "url": "https://www.sage.com/en-gb/blog/file-a-tax-return-online/"
+      "text": "**Payroll issues Common problems how** - (sage.com) Payroll issues: Common problems and how to fix them",
+      "url": "https://www.sage.com/en-gb/blog/payroll-issues/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.sage.com/en-gb/blog/tax-code-notices-hmrc/",
+    "https://www.sage.com/en-gb/blog/free-vs-paid-payroll-software/",
+    "https://www.sage.com/en-gb/blog/switching-payroll-software-mid-tax-year/",
+    "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/",
     "https://www.sage.com/en-gb/blog/self-assessment-deadline-7-things-to-check-now/",
-    "https://www.sage.com/en-gb/blog/15-hidden-self-assessment-expenses/",
-    "https://www.sage.com/en-gb/blog/accountant-apps-sifted-summit/",
-    "https://www.sage.com/en-gb/blog/file-a-tax-return-online/"
+    "https://www.sage.com/en-gb/blog/payroll-issues/"
   ],
   "note": "fallback (summary generation error)"
 }

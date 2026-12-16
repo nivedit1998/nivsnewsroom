@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-15T05:25:02.951Z",
+  "generatedAt": "2026-12-16T03:50:10.937Z",
   "bullets": [
     {
-      "text": "**If you ve ever used** - (9to5google.com) If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
-      "url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/"
+      "text": "**Allstate finally admits massive tech** - (techcrunch.com) Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
     },
     {
-      "text": "**Claude users biggest request AI** - (techcrunch.com) Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      "text": "**iOS 27 4 expands Siri** - (9to5mac.com) iOS 27.4 expands Siri AI voice customization to more users",
+      "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/"
     },
     {
-      "text": "**iOS 27 4 will expand** - (9to5mac.com) iOS 27.4 will expand this Siri AI feature to more users, per leak",
-      "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/"
+      "text": "**New York Times reaches AI** - (theverge.com) The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
     },
     {
-      "text": "**Antares Nuclear has raised 935M** - (techcrunch.com) Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
+      "text": "**Freebuff raises 15M it bets** - (techcrunch.com) Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
     },
     {
-      "text": "**macOS 27 3 privacy indicators** - (9to5mac.com) macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
-      "url": "https://9to5mac.com/2026/12/10/happy-hour-620/"
+      "text": "**first Mac minis built US** - (9to5mac.com) The first Mac minis built in the US are now shipping to customers",
+      "url": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
-    "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/",
-    "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-    "https://9to5mac.com/2026/12/10/happy-hour-620/"
+    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/",
+    "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/"
   ],
   "note": "fallback (summary generation error)"
 }

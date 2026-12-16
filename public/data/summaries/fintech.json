@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-15T05:25:21.879Z",
+  "generatedAt": "2026-12-16T03:50:32.198Z",
   "bullets": [
+    {
+      "text": "**Synapse Settlement Exposes Blind Spot** - (pymnts.com) Synapse Settlement Exposes a Blind Spot in FinTech Finance",
+      "url": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/"
+    },
     {
       "text": "**New Zealand card payments set** - (thefintechtimes.com) New Zealand card payments set for steady growth to 2030, says GlobalData",
       "url": "https://thefintechtimes.com/payments/new-zealand-card-payments-set-steady-growth-2030-says-globaldata"
+    },
+    {
+      "text": "**Chartwell buy 27 retirement residences** - (thefintechtimes.com) Chartwell to buy 27 retirement residences from PSP for C$2.55bn",
+      "url": "https://thefintechtimes.com/fintech/chartwell-buy-27-retirement-residences-psp-c255bn"
     },
     {
       "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
       "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
     },
     {
-      "text": "**Stop treating payments page bottom** - (paymentsdive.com) Stop treating the payments page as the bottom of the funnel",
-      "url": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/"
-    },
-    {
-      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
-      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
-    },
-    {
-      "text": "**PayTabs Egypt Klivvr collaborate flexible** - (finextra.com) PayTabs Egypt and Klivvr collaborate on flexible payments",
-      "url": "https://www.finextra.com/pressarticle/111952/paytabs-egypt-and-klivvr-collaborate-on-flexible-payments"
+      "text": "**Mukuru launches Account Card South** - (thefintechtimes.com) Mukuru launches Account and Card in South Africa",
+      "url": "https://thefintechtimes.com/banking/mukuru-launches-account-and-card-south-africa"
     }
   ],
-  "inputHash": "d3dba0d0116bdb5181ab6043e7f48b53c0618b437735d3a7261ba62004a37a02",
+  "inputHash": "4cec80839f4b8ea2edb3146baa5de4f87f066206f14f630049fe1cdd9e8cb1bf",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/",
     "https://thefintechtimes.com/payments/new-zealand-card-payments-set-steady-growth-2030-says-globaldata",
+    "https://thefintechtimes.com/fintech/chartwell-buy-27-retirement-residences-psp-c255bn",
     "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-    "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
+    "https://thefintechtimes.com/banking/mukuru-launches-account-and-card-south-africa",
+    "https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/",
+    "https://www.finextra.com/pressarticle/111976/visa-tap-to-phone-surpasses-one-billion-transactions",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://www.finextra.com/pressarticle/111952/paytabs-egypt-and-klivvr-collaborate-on-flexible-payments",
-    "https://www.finextra.com/newsarticle/48895/amazon-and-santander-launch-bnpl-options-in-ireland",
-    "https://thefintechtimes.com/crypto-digital-assets/luno-nigeria-wins-sec-licence-digital-assets-exchange",
-    "https://thefintechtimes.com/regulation/ojk-levies-record-idr-21trn-fines-indonesia-capital-market-crackdown",
-    "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
-    "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/"
+    "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
+    "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/"
   ],
   "note": "fallback (summary generation error)"
 }
