@@ -1,35 +1,20 @@
 {
-  "generatedAt": "2026-12-16T19:01:54.938Z",
+  "generatedAt": "2026-12-17T15:15:19.716Z",
   "bullets": [
     {
       "text": "**Resisting Splinternet RETN founder vows** - (totaltele.com) Resisting the Splinternet: RETN founder vows to fight US ban",
       "url": "https://totaltele.com/resisting-the-splinternet-retn-founder-vows-to-fight-us-ban/"
     },
     {
-      "text": "**BICS acquire French wholesale carrier** - (totaltele.com) BICS to acquire French wholesale carrier iBasis",
-      "url": "https://totaltele.com/bics-to-acquire-french-wholesale-carrier-ibasis/"
-    },
-    {
-      "text": "**GSMA Launches Innovation Fund Offering** - (gsma.com) GSMA Launches Innovation Fund Offering Grants of up to £250,000 for AI-enabled Solutions to Improve Financial Health",
-      "url": "https://www.gsma.com/newsroom/press-release/gsma-launches-innovation-fund-offering-grants-of-up-to-250000-for-ai-enabled-solutions-to-improve-financial-health/"
-    },
-    {
-      "text": "**Shenzhen Loop Area Institute Integrating** - (totaltele.com) Shenzhen Loop Area Institute: Integrating Industry, Education, and Research to Build a World-Class Training Base for Top AI Talent",
+      "text": "**Shenzhen Loop Area Institute Integrating** - (totaltele.com) Shenzhen Loop Area Institute: Integrating industry, education, and research to build a world-class training base for top AI talent",
       "url": "https://totaltele.com/shenzhen-loop-area-institute-integrating-industry-education-and-research-to-build-a-world-class-training-base-for-top-ai-talent/"
-    },
-    {
-      "text": "**BT Telef nica Germany Vodafone** - (gsma.com) BT, Telefónica Germany and Vodafone explore quantum computing with GSMA Foundry and QCentroid",
-      "url": "https://www.gsma.com/newsroom/press-release/bt-telefonica-germany-and-vodafone-explore-quantum-computing-with-gsma-foundry-and-qcentroid/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://totaltele.com/resisting-the-splinternet-retn-founder-vows-to-fight-us-ban/",
-    "https://totaltele.com/bics-to-acquire-french-wholesale-carrier-ibasis/",
-    "https://www.gsma.com/newsroom/press-release/gsma-launches-innovation-fund-offering-grants-of-up-to-250000-for-ai-enabled-solutions-to-improve-financial-health/",
-    "https://totaltele.com/shenzhen-loop-area-institute-integrating-industry-education-and-research-to-build-a-world-class-training-base-for-top-ai-talent/",
-    "https://www.gsma.com/newsroom/press-release/bt-telefonica-germany-and-vodafone-explore-quantum-computing-with-gsma-foundry-and-qcentroid/"
+    "https://totaltele.com/shenzhen-loop-area-institute-integrating-industry-education-and-research-to-build-a-world-class-training-base-for-top-ai-talent/"
   ],
   "note": "fallback (summary generation error)"
 }

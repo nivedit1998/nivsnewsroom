@@ -1,39 +1,41 @@
 {
-  "generatedAt": "2026-12-16T19:02:01.541Z",
+  "generatedAt": "2026-12-17T15:15:25.325Z",
   "bullets": [
     {
-      "text": "**Hercle CrissCross link stablecoin rails** - (thefintechtimes.com) Hercle and CrissCross link stablecoin rails to Africa payouts",
-      "url": "https://thefintechtimes.com/payments/hercle-and-crisscross-link-stablecoin-rails-africa-payouts"
+      "text": "**Beyond Payments How Lulu Financial** - (thefintechtimes.com) Beyond Payments: How Lulu Financial Connects Customers to Capital",
+      "url": "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital"
     },
     {
       "text": "**New Global Index Rank Anti-Financial** - (thefintechtimes.com) New Global Index to Rank Anti-Financial Crime Tech Ecosystems",
       "url": "https://thefintechtimes.com/regulation/new-global-index-rank-anti-financial-crime-tech-ecosystems"
     },
     {
-      "text": "**Authorities complete 2026 review payments** - (fca.org.uk) Authorities complete 2026 review of payments Memorandum of Understanding",
-      "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026"
+      "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
+    },
+    {
+      "text": "**Ebanx partners Booking com expand** - (finextra.com) Ebanx partners with Booking.com to expand payment access for Brazilian travellers",
+      "url": "https://www.finextra.com/pressarticle/111995/ebanx-partners-with-bookingcom-to-expand-payment-access-for-brazilian-travellers"
     },
     {
       "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
       "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
-    },
-    {
-      "text": "**Stop treating payments page bottom** - (paymentsdive.com) Stop treating the payments page as the bottom of the funnel",
-      "url": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/"
     }
   ],
-  "inputHash": "75b8bf17560dee2535a1cdc69ed9479dd0b55de65f6613c8f05e2f2fb9d22d6b",
+  "inputHash": "81d42149a311952a754703ffdd340f14444c3a4bd2d2e64af836a88fef97b4c5",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/payments/hercle-and-crisscross-link-stablecoin-rails-africa-payouts",
+    "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital",
     "https://thefintechtimes.com/regulation/new-global-index-rank-anti-financial-crime-tech-ecosystems",
-    "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
+    "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+    "https://www.finextra.com/pressarticle/111995/ebanx-partners-with-bookingcom-to-expand-payment-access-for-brazilian-travellers",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
+    "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network",
     "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
-    "https://thefintechtimes.com/crypto-digital-assets/m1x-global-what-sec-registration-changes-usdm1",
-    "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
-    "https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/"
+    "https://www.finextra.com/pressarticle/111993/klover-brings-bnpl-beyond-the-checkout-page",
+    "https://thefintechtimes.com/regulation/anti-financial-crime-tech-industry-small-specialists",
+    "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/"
   ],
   "note": "fallback (summary generation error)"
 }
