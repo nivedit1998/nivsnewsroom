@@ -1,20 +1,35 @@
 {
-  "generatedAt": "2026-12-17T15:15:19.716Z",
+  "generatedAt": "2026-12-18T15:09:56.089Z",
   "bullets": [
     {
       "text": "**Resisting Splinternet RETN founder vows** - (totaltele.com) Resisting the Splinternet: RETN founder vows to fight US ban",
       "url": "https://totaltele.com/resisting-the-splinternet-retn-founder-vows-to-fight-us-ban/"
     },
     {
+      "text": "**Wi-Fi 2027 what expect year** - (rcrwireless.com) Wi-Fi in 2027 – what to expect in the year ahead (Analyst Angle)",
+      "url": "https://rcrwireless.com/20261215/analyst-angle/wi-fi-in-2027-what-to-expect-in-the-year-ahead-analyst-angle"
+    },
+    {
+      "text": "**How AI chipmakers use financing** - (rcrwireless.com) How AI chipmakers use financing to secure future sales (Analyst Angle)",
+      "url": "https://rcrwireless.com/20261215/analyst-angle/how-ai-chipmakers-use-financing-to-secure-future-sales-analyst-angle"
+    },
+    {
       "text": "**Shenzhen Loop Area Institute Integrating** - (totaltele.com) Shenzhen Loop Area Institute: Integrating industry, education, and research to build a world-class training base for top AI talent",
       "url": "https://totaltele.com/shenzhen-loop-area-institute-integrating-industry-education-and-research-to-build-a-world-class-training-base-for-top-ai-talent/"
+    },
+    {
+      "text": "**Ericsson says AI RAN live** - (rcrwireless.com) Ericsson says AI RAN is live at more than 60,000 commercial sites",
+      "url": "https://rcrwireless.com/20261214/ai/ericsson-ai-ran-commercial-sites"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://totaltele.com/resisting-the-splinternet-retn-founder-vows-to-fight-us-ban/",
-    "https://totaltele.com/shenzhen-loop-area-institute-integrating-industry-education-and-research-to-build-a-world-class-training-base-for-top-ai-talent/"
+    "https://rcrwireless.com/20261215/analyst-angle/wi-fi-in-2027-what-to-expect-in-the-year-ahead-analyst-angle",
+    "https://rcrwireless.com/20261215/analyst-angle/how-ai-chipmakers-use-financing-to-secure-future-sales-analyst-angle",
+    "https://totaltele.com/shenzhen-loop-area-institute-integrating-industry-education-and-research-to-build-a-world-class-training-base-for-top-ai-talent/",
+    "https://rcrwireless.com/20261214/ai/ericsson-ai-ran-commercial-sites"
   ],
   "note": "fallback (summary generation error)"
 }

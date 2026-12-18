@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-17T15:15:33.955Z",
+  "generatedAt": "2026-12-18T15:10:14.169Z",
   "bullets": [
+    {
+      "text": "**Everyday agentic AI How Sage** - (sage.com) Everyday agentic AI: How Sage is reshaping the future of accounting with MTD",
+      "url": "https://www.sage.com/en-gb/blog/agentic-ai-in-practice-how-sage-is-reshaping-the-future-of-accounting-with-mtd/"
+    },
     {
       "text": "**Paid vs free payroll software** - (sage.com) Paid vs free payroll software: what you actually give up",
       "url": "https://www.sage.com/en-gb/blog/free-vs-paid-payroll-software/"
@@ -16,20 +20,16 @@
     {
       "text": "**What accounts receivable Definition examples** - (sage.com) What is accounts receivable? Definition and examples",
       "url": "https://www.sage.com/en-gb/blog/what-is-accounts-receivable/"
-    },
-    {
-      "text": "**What deferred income why does** - (sage.com) What is deferred income and why does it matter?",
-      "url": "https://www.sage.com/en-gb/blog/what-is-deferred-income/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://www.sage.com/en-gb/blog/agentic-ai-in-practice-how-sage-is-reshaping-the-future-of-accounting-with-mtd/",
     "https://www.sage.com/en-gb/blog/free-vs-paid-payroll-software/",
     "https://www.sage.com/en-gb/blog/switching-payroll-software-mid-tax-year/",
     "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/",
-    "https://www.sage.com/en-gb/blog/what-is-accounts-receivable/",
-    "https://www.sage.com/en-gb/blog/what-is-deferred-income/"
+    "https://www.sage.com/en-gb/blog/what-is-accounts-receivable/"
   ],
   "note": "fallback (summary generation error)"
 }

@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-17T15:15:25.325Z",
+  "generatedAt": "2026-12-18T15:10:03.978Z",
   "bullets": [
     {
-      "text": "**Beyond Payments How Lulu Financial** - (thefintechtimes.com) Beyond Payments: How Lulu Financial Connects Customers to Capital",
-      "url": "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital"
+      "text": "**Egypt s Axis raises 34** - (thefintechtimes.com) Egypt's Axis raises $34.5m Series A led by EBRD for digital wallet push",
+      "url": "https://thefintechtimes.com/payments/egypts-axis-raises-345m-series-led-ebrd-digital-wallet-push"
     },
     {
-      "text": "**New Global Index Rank Anti-Financial** - (thefintechtimes.com) New Global Index to Rank Anti-Financial Crime Tech Ecosystems",
-      "url": "https://thefintechtimes.com/regulation/new-global-index-rank-anti-financial-crime-tech-ecosystems"
+      "text": "**Supporting use AI agents Open** - (openbanking.org.uk) Supporting the use of AI agents in Open Banking",
+      "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/"
+    },
+    {
+      "text": "**Starlight raises 5 3m seed** - (thefintechtimes.com) Starlight raises $5.3m seed to embed benefits access in banking apps",
+      "url": "https://thefintechtimes.com/banking/starlight-raises-53m-seed-embed-benefits-access-banking-apps"
     },
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
     },
     {
-      "text": "**Ebanx partners Booking com expand** - (finextra.com) Ebanx partners with Booking.com to expand payment access for Brazilian travellers",
-      "url": "https://www.finextra.com/pressarticle/111995/ebanx-partners-with-bookingcom-to-expand-payment-access-for-brazilian-travellers"
-    },
-    {
-      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
-      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
+      "text": "**Unlimit power payments across ChargeZone** - (thefintechtimes.com) Unlimit to power payments across ChargeZone's 15,000 EV charge points",
+      "url": "https://thefintechtimes.com/payments/unlimit-power-payments-across-chargezones-15000-ev-charge-points"
     }
   ],
-  "inputHash": "81d42149a311952a754703ffdd340f14444c3a4bd2d2e64af836a88fef97b4c5",
+  "inputHash": "3e6e440c4a7d48645222ef691267356b4ed41edb9d4b4119070ad621fb56a1d3",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital",
-    "https://thefintechtimes.com/regulation/new-global-index-rank-anti-financial-crime-tech-ecosystems",
+    "https://thefintechtimes.com/payments/egypts-axis-raises-345m-series-led-ebrd-digital-wallet-push",
+    "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/",
+    "https://thefintechtimes.com/banking/starlight-raises-53m-seed-embed-benefits-access-banking-apps",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-    "https://www.finextra.com/pressarticle/111995/ebanx-partners-with-bookingcom-to-expand-payment-access-for-brazilian-travellers",
+    "https://thefintechtimes.com/payments/unlimit-power-payments-across-chargezones-15000-ev-charge-points",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network",
     "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
     "https://www.finextra.com/pressarticle/111993/klover-brings-bnpl-beyond-the-checkout-page",
-    "https://thefintechtimes.com/regulation/anti-financial-crime-tech-industry-small-specialists",
-    "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/"
+    "https://www.finextra.com/blogposting/33821/top-2027-predictions-for-commercial-payments",
+    "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey"
   ],
   "note": "fallback (summary generation error)"
 }
