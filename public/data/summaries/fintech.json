@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:10:03.978Z",
+  "generatedAt": "2026-12-19T14:26:03.225Z",
   "bullets": [
     {
       "text": "**Egypt s Axis raises 34** - (thefintechtimes.com) Egypt's Axis raises $34.5m Series A led by EBRD for digital wallet push",
@@ -10,32 +10,32 @@
       "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/"
     },
     {
+      "text": "**Beyond Payments How Lulu Financial** - (thefintechtimes.com) Beyond Payments: How Lulu Financial Connects Customers to Capital",
+      "url": "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital"
+    },
+    {
       "text": "**Starlight raises 5 3m seed** - (thefintechtimes.com) Starlight raises $5.3m seed to embed benefits access in banking apps",
       "url": "https://thefintechtimes.com/banking/starlight-raises-53m-seed-embed-benefits-access-banking-apps"
     },
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
-    },
-    {
-      "text": "**Unlimit power payments across ChargeZone** - (thefintechtimes.com) Unlimit to power payments across ChargeZone's 15,000 EV charge points",
-      "url": "https://thefintechtimes.com/payments/unlimit-power-payments-across-chargezones-15000-ev-charge-points"
     }
   ],
-  "inputHash": "3e6e440c4a7d48645222ef691267356b4ed41edb9d4b4119070ad621fb56a1d3",
+  "inputHash": "4d10af013c676f4d0cf749a378173fb59b489a36c647c953e7d3667fe8445e7b",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://thefintechtimes.com/payments/egypts-axis-raises-345m-series-led-ebrd-digital-wallet-push",
     "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/",
+    "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital",
     "https://thefintechtimes.com/banking/starlight-raises-53m-seed-embed-benefits-access-banking-apps",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-    "https://thefintechtimes.com/payments/unlimit-power-payments-across-chargezones-15000-ev-charge-points",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
-    "https://www.finextra.com/pressarticle/111993/klover-brings-bnpl-beyond-the-checkout-page",
     "https://www.finextra.com/blogposting/33821/top-2027-predictions-for-commercial-payments",
-    "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey"
+    "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey",
+    "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
+    "https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/"
   ],
   "note": "fallback (summary generation error)"
 }

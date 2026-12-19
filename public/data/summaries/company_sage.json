@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:10:14.169Z",
+  "generatedAt": "2026-12-19T14:26:12.472Z",
   "bullets": [
     {
       "text": "**Everyday agentic AI How Sage** - (sage.com) Everyday agentic AI: How Sage is reshaping the future of accounting with MTD",
@@ -10,16 +10,16 @@
       "url": "https://www.sage.com/en-gb/blog/free-vs-paid-payroll-software/"
     },
     {
+      "text": "**Tax season without burnout How** - (sage.com) Tax season without burnout: How to protect your weekends",
+      "url": "https://www.sage.com/en-gb/blog/acccountant-tax-season-without-burnout/"
+    },
+    {
       "text": "**Switching payroll software mid-year without** - (sage.com) Switching payroll software mid-year without losing your YTD figures",
       "url": "https://www.sage.com/en-gb/blog/switching-payroll-software-mid-tax-year/"
     },
     {
       "text": "**Signs you ve outgrown payroll** - (sage.com) Signs you’ve outgrown payroll software",
       "url": "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/"
-    },
-    {
-      "text": "**What accounts receivable Definition examples** - (sage.com) What is accounts receivable? Definition and examples",
-      "url": "https://www.sage.com/en-gb/blog/what-is-accounts-receivable/"
     }
   ],
   "promptVersion": "insights-v2",
@@ -27,9 +27,9 @@
   "contextUrls": [
     "https://www.sage.com/en-gb/blog/agentic-ai-in-practice-how-sage-is-reshaping-the-future-of-accounting-with-mtd/",
     "https://www.sage.com/en-gb/blog/free-vs-paid-payroll-software/",
+    "https://www.sage.com/en-gb/blog/acccountant-tax-season-without-burnout/",
     "https://www.sage.com/en-gb/blog/switching-payroll-software-mid-tax-year/",
-    "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/",
-    "https://www.sage.com/en-gb/blog/what-is-accounts-receivable/"
+    "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/"
   ],
   "note": "fallback (summary generation error)"
 }

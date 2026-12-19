@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-18T15:09:44.287Z",
+  "generatedAt": "2026-12-19T14:25:47.510Z",
   "bullets": [
+    {
+      "text": "**Anthropic wants pace AI development** - (techcrunch.com) Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
     {
       "text": "**Discord users today day check** - (9to5google.com) Discord users, today is the day to check on those scary new privacy settings",
       "url": "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/"
     },
     {
-      "text": "**Mercor acknowledges customers paused projects** - (techcrunch.com) Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+      "text": "**Can New Name Get TP-Link** - (cnet.com) Can a New Name Get TP-Link Past the FCC’s Router Ban?",
+      "url": "https://www.cnet.com/home/internet/tp-link-arqorem-fcc-router-ban-new-name/"
+    },
+    {
+      "text": "**EFF calls Google let everyone** - (techcrunch.com) EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
     },
     {
       "text": "**iOS 27 3 has hidden** - (9to5mac.com) iOS 27.3 has hidden new privacy feature, here’s how to enable it",
       "url": "https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/"
-    },
-    {
-      "text": "**Android 17 QPR3 Beta adds** - (9to5google.com) Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
-      "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/"
-    },
-    {
-      "text": "**iOS 27 4 expands Siri** - (9to5mac.com) iOS 27.4 expands Siri AI voice customization to more users",
-      "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
     "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/",
-    "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/",
-    "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
-    "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/"
+    "https://www.cnet.com/home/internet/tp-link-arqorem-fcc-router-ban-new-name/",
+    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/"
   ],
   "note": "fallback (summary generation error)"
 }
