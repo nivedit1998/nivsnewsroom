@@ -1,9 +1,17 @@
 {
-  "generatedAt": "2026-12-20T14:43:00.265Z",
+  "generatedAt": "2026-12-21T18:01:47.229Z",
   "bullets": [
     {
       "text": "**Everyday agentic AI How Sage** - (sage.com) Everyday agentic AI: How Sage is reshaping the future of accounting with MTD",
       "url": "https://www.sage.com/en-gb/blog/agentic-ai-in-practice-how-sage-is-reshaping-the-future-of-accounting-with-mtd/"
+    },
+    {
+      "text": "**Sage x Checkatrade Why Making** - (sage.com) Sage x Checkatrade: Why Making Tax Digital for Income Tax is cutting admin for sole traders",
+      "url": "https://www.sage.com/en-gb/blog/sage-x-checkatrade-why-making-tax-digital-for-income-tax-is-cutting-admin-for-sole-traders/"
+    },
+    {
+      "text": "**Making Tax Digital checklist complete** - (sage.com) Making Tax Digital checklist: complete MTD for VAT guide",
+      "url": "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/"
     },
     {
       "text": "**Paid vs free payroll software** - (sage.com) Paid vs free payroll software: what you actually give up",
@@ -12,24 +20,16 @@
     {
       "text": "**Tax season without burnout How** - (sage.com) Tax season without burnout: How to protect your weekends",
       "url": "https://www.sage.com/en-gb/blog/acccountant-tax-season-without-burnout/"
-    },
-    {
-      "text": "**Switching payroll software mid-year without** - (sage.com) Switching payroll software mid-year without losing your YTD figures",
-      "url": "https://www.sage.com/en-gb/blog/switching-payroll-software-mid-tax-year/"
-    },
-    {
-      "text": "**Signs you ve outgrown payroll** - (sage.com) Signs you’ve outgrown payroll software",
-      "url": "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://www.sage.com/en-gb/blog/agentic-ai-in-practice-how-sage-is-reshaping-the-future-of-accounting-with-mtd/",
+    "https://www.sage.com/en-gb/blog/sage-x-checkatrade-why-making-tax-digital-for-income-tax-is-cutting-admin-for-sole-traders/",
+    "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/",
     "https://www.sage.com/en-gb/blog/free-vs-paid-payroll-software/",
-    "https://www.sage.com/en-gb/blog/acccountant-tax-season-without-burnout/",
-    "https://www.sage.com/en-gb/blog/switching-payroll-software-mid-tax-year/",
-    "https://www.sage.com/en-gb/blog/signs-time-to-switch-payroll-software/"
+    "https://www.sage.com/en-gb/blog/acccountant-tax-season-without-burnout/"
   ],
   "note": "fallback (summary generation error)"
 }
