@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-21T18:01:37.506Z",
+  "generatedAt": "2026-12-22T16:00:14.484Z",
   "bullets": [
-    {
-      "text": "**U S Bank completes first** - (thefintechtimes.com) U.S. Bank completes first stablecoin fund subscription using USDC",
-      "url": "https://thefintechtimes.com/banking/us-bank-completes-first-stablecoin-fund-subscription-using-usdc"
-    },
     {
       "text": "**Supporting use AI agents Open** - (openbanking.org.uk) Supporting the use of AI agents in Open Banking",
       "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/"
     },
     {
-      "text": "**Beyond Payments How Lulu Financial** - (thefintechtimes.com) Beyond Payments: How Lulu Financial Connects Customers to Capital",
-      "url": "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital"
+      "text": "**OKTO Payments brings Pix reconciliation** - (thefintechtimes.com) OKTO Payments brings Pix reconciliation into MarketUP's retail ERP",
+      "url": "https://thefintechtimes.com/payments/okto-payments-brings-pix-reconciliation-marketups-retail-erp"
+    },
+    {
+      "text": "**MoonPay launches MoonPay Cards offering** - (finextra.com) MoonPay launches MoonPay Cards, offering stablecoin payments",
+      "url": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments"
     },
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
     },
     {
-      "text": "**Starlight raises 5 3m seed** - (thefintechtimes.com) Starlight raises $5.3m seed to embed benefits access in banking apps",
-      "url": "https://thefintechtimes.com/banking/starlight-raises-53m-seed-embed-benefits-access-banking-apps"
+      "text": "**Serdis Inventi partner direct payment** - (thefintechtimes.com) Serdis and Inventi partner on direct payment access for EMIs",
+      "url": "https://thefintechtimes.com/payments/serdis-and-inventi-partner-direct-payment-access-emis"
     }
   ],
-  "inputHash": "ae4e2cee1ba727b7c75df1a0650fc7f93f68fd4b541afcac38e52a62d6afb0a4",
+  "inputHash": "39ece35641628254684c27337cfb9d64af4ed6e5b7e63bff9b3a49654beccc40",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/banking/us-bank-completes-first-stablecoin-fund-subscription-using-usdc",
     "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/",
-    "https://thefintechtimes.com/blockchain/beyond-payments-how-lulu-financial-connects-customers-capital",
+    "https://thefintechtimes.com/payments/okto-payments-brings-pix-reconciliation-marketups-retail-erp",
+    "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-    "https://thefintechtimes.com/banking/starlight-raises-53m-seed-embed-benefits-access-banking-apps",
+    "https://thefintechtimes.com/payments/serdis-and-inventi-partner-direct-payment-access-emis",
     "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://www.paymentsdive.com/news/klarna-investor-grabs-more-shares/886437/",
-    "https://www.finextra.com/blogposting/33821/top-2027-predictions-for-commercial-payments",
-    "https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/"
+    "https://thefintechtimes.com/crypto-digital-assets/whitebit-secures-vara-licence-launch-regulated-dubai-exchange",
+    "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
+    "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/"
   ],
   "note": "fallback (summary generation error)"
 }

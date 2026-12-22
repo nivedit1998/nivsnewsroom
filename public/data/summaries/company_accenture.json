@@ -1,13 +1,9 @@
 {
-  "generatedAt": "2026-12-21T18:01:40.223Z",
+  "generatedAt": "2026-12-22T16:00:17.823Z",
   "bullets": [
     {
       "text": "**Accenture Acquire Global Security Experts** - (newsroom.accenture.com) Accenture to Acquire Global Security Experts in Japan",
       "url": "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan"
-    },
-    {
-      "text": "**Accenture Acquires Indigo Consulting Expand** - (newsroom.accenture.com) Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
-      "url": "https://newsroom.accenture.com/news/2026/accenture-acquires-indigo-consulting-to-expand-identity-cybersecurity-capabilities-in-canada"
     },
     {
       "text": "**Accenture Reports First-Quarter Fiscal 2027** - (newsroom.accenture.com) Accenture Reports First-Quarter Fiscal 2027 Results",
@@ -18,7 +14,6 @@
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan",
-    "https://newsroom.accenture.com/news/2026/accenture-acquires-indigo-consulting-to-expand-identity-cybersecurity-capabilities-in-canada",
     "https://newsroom.accenture.com/news/2026/accenture-reports-first-quarter-fiscal-2027-results"
   ],
   "note": "fallback (summary generation error)"
