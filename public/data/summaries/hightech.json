@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-22T15:59:59.258Z",
+  "generatedAt": "2026-12-23T15:54:29.677Z",
   "bullets": [
+    {
+      "text": "**Meta glasslighting me smart glasses** - (theverge.com) Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+    },
     {
       "text": "**Massive AT&T data breach cost** - (9to5mac.com) Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
       "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/"
+    },
+    {
+      "text": "**year wearables got creepy** - (theverge.com) The year wearables got creepy",
+      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap"
     },
     {
       "text": "**Proton takes Google Translate privacy-focused** - (techcrunch.com) Proton takes on Google Translate with a privacy-focused translation service",
       "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
     },
     {
-      "text": "**OpenAI thinks perplexity could help** - (techcrunch.com) OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-    },
-    {
-      "text": "**Discord users today day check** - (9to5google.com) Discord users, today is the day to check on those scary new privacy settings",
-      "url": "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/"
-    },
-    {
-      "text": "**Amazon s New AI Agent** - (cnet.com) Amazon’s New AI Agent, Instinct, Can Browse and Shop but Can’t Buy",
-      "url": "https://www.cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/"
+      "text": "**Indian nonprofit asks competition regulator** - (techcrunch.com) Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
     "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
+    "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
     "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-    "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/",
-    "https://www.cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/"
+    "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
   ],
   "note": "fallback (summary generation error)"
 }

@@ -1,13 +1,17 @@
 {
-  "generatedAt": "2026-12-22T16:00:14.484Z",
+  "generatedAt": "2026-12-23T15:54:45.671Z",
   "bullets": [
+    {
+      "text": "**SettleMint CMA sign MoU bring** - (thefintechtimes.com) SettleMint and CMA sign MoU to bring tokenisation to 60+ central banks",
+      "url": "https://thefintechtimes.com/crypto-digital-assets/settlemint-and-cma-sign-mou-bring-tokenisation-60-central-banks"
+    },
+    {
+      "text": "**Bybit Pay introduces crypto bill** - (finextra.com) Bybit Pay introduces crypto bill payments in selected LATAM markets",
+      "url": "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets"
+    },
     {
       "text": "**Supporting use AI agents Open** - (openbanking.org.uk) Supporting the use of AI agents in Open Banking",
       "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/"
-    },
-    {
-      "text": "**OKTO Payments brings Pix reconciliation** - (thefintechtimes.com) OKTO Payments brings Pix reconciliation into MarketUP's retail ERP",
-      "url": "https://thefintechtimes.com/payments/okto-payments-brings-pix-reconciliation-marketups-retail-erp"
     },
     {
       "text": "**MoonPay launches MoonPay Cards offering** - (finextra.com) MoonPay launches MoonPay Cards, offering stablecoin payments",
@@ -16,24 +20,20 @@
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
-    },
-    {
-      "text": "**Serdis Inventi partner direct payment** - (thefintechtimes.com) Serdis and Inventi partner on direct payment access for EMIs",
-      "url": "https://thefintechtimes.com/payments/serdis-and-inventi-partner-direct-payment-access-emis"
     }
   ],
-  "inputHash": "39ece35641628254684c27337cfb9d64af4ed6e5b7e63bff9b3a49654beccc40",
+  "inputHash": "063443738f3776d0e3608347384a227dd596a6d3ae01609ff37dd5e6911eade5",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
+    "https://thefintechtimes.com/crypto-digital-assets/settlemint-and-cma-sign-mou-bring-tokenisation-60-central-banks",
+    "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets",
     "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/",
-    "https://thefintechtimes.com/payments/okto-payments-brings-pix-reconciliation-marketups-retail-erp",
     "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-    "https://thefintechtimes.com/payments/serdis-and-inventi-partner-direct-payment-access-emis",
-    "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments",
+    "https://thefintechtimes.com/fintech/finom-secures-300m-cvf-extension-arr-crosses-eur100m",
+    "https://thefintechtimes.com/payments/feedzais-tejal-kaur-what-psr-asks-europes-banks",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://thefintechtimes.com/crypto-digital-assets/whitebit-secures-vara-licence-launch-regulated-dubai-exchange",
     "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
     "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/"
   ],

@@ -1,35 +1,30 @@
 {
-  "generatedAt": "2026-12-22T16:00:05.758Z",
+  "generatedAt": "2026-12-23T15:54:37.194Z",
   "bullets": [
     {
       "text": "**Ericsson Telefonica demo quantum-safe 5G** - (totaltele.com) Ericsson and Telefonica demo quantum-safe 5G roaming",
       "url": "https://totaltele.com/ericsson-and-telefonica-demo-quantum-safe-5g-roaming/"
     },
     {
-      "text": "**Resisting Splinternet RETN founder vows** - (totaltele.com) Resisting the Splinternet: RETN founder vows to fight US ban",
-      "url": "https://totaltele.com/resisting-the-splinternet-retn-founder-vows-to-fight-us-ban/"
-    },
-    {
-      "text": "**Wi-Fi 2027 what expect year** - (rcrwireless.com) Wi-Fi in 2027 – what to expect in the year ahead (Analyst Angle)",
-      "url": "https://rcrwireless.com/20261215/analyst-angle/wi-fi-in-2027-what-to-expect-in-the-year-ahead-analyst-angle"
-    },
-    {
       "text": "**Ericsson signs hyperscaler agreements deliver** - (rcrwireless.com) Ericsson signs hyperscaler agreements to deliver network and compute infrastructure",
       "url": "https://rcrwireless.com/20261221/ai/ericsson-hyperscaler-infrastructure"
     },
     {
-      "text": "**Amdocs Nvidia expand agentic AI** - (rcrwireless.com) Amdocs and Nvidia expand agentic AI for network operations",
-      "url": "https://rcrwireless.com/20261215/ai/amdocs-nvidia-agentic-ai-network-ops"
+      "text": "**vRAN has its moment Samsung** - (rcrwireless.com) vRAN has its moment as Samsung pushes CPU economics with Verizon, KDDI",
+      "url": "https://rcrwireless.com/20261217/network-infrastructure/vran-has-its-moment-as-samsung-pushes-cpu-economics-with-verizon-kddi"
+    },
+    {
+      "text": "**Telcos missing sales microagents Reader** - (rcrwireless.com) Telcos’ missing sales microagents (Reader Forum)",
+      "url": "https://rcrwireless.com/20261218/reader-forum/telcos-missing-sales-microagents-reader-forum"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://totaltele.com/ericsson-and-telefonica-demo-quantum-safe-5g-roaming/",
-    "https://totaltele.com/resisting-the-splinternet-retn-founder-vows-to-fight-us-ban/",
-    "https://rcrwireless.com/20261215/analyst-angle/wi-fi-in-2027-what-to-expect-in-the-year-ahead-analyst-angle",
     "https://rcrwireless.com/20261221/ai/ericsson-hyperscaler-infrastructure",
-    "https://rcrwireless.com/20261215/ai/amdocs-nvidia-agentic-ai-network-ops"
+    "https://rcrwireless.com/20261217/network-infrastructure/vran-has-its-moment-as-samsung-pushes-cpu-economics-with-verizon-kddi",
+    "https://rcrwireless.com/20261218/reader-forum/telcos-missing-sales-microagents-reader-forum"
   ],
   "note": "fallback (summary generation error)"
 }

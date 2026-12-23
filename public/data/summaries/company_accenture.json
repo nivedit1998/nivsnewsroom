@@ -1,10 +1,6 @@
 {
-  "generatedAt": "2026-12-22T16:00:17.823Z",
+  "generatedAt": "2026-12-23T15:54:48.628Z",
   "bullets": [
-    {
-      "text": "**Accenture Acquire Global Security Experts** - (newsroom.accenture.com) Accenture to Acquire Global Security Experts in Japan",
-      "url": "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan"
-    },
     {
       "text": "**Accenture Reports First-Quarter Fiscal 2027** - (newsroom.accenture.com) Accenture Reports First-Quarter Fiscal 2027 Results",
       "url": "https://newsroom.accenture.com/news/2026/accenture-reports-first-quarter-fiscal-2027-results"
@@ -13,7 +9,6 @@
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan",
     "https://newsroom.accenture.com/news/2026/accenture-reports-first-quarter-fiscal-2027-results"
   ],
   "note": "fallback (summary generation error)"
