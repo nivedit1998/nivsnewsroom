@@ -1,30 +1,35 @@
 {
-  "generatedAt": "2026-12-23T15:54:37.194Z",
+  "generatedAt": "2026-12-24T15:48:07.333Z",
   "bullets": [
     {
       "text": "**Ericsson Telefonica demo quantum-safe 5G** - (totaltele.com) Ericsson and Telefonica demo quantum-safe 5G roaming",
       "url": "https://totaltele.com/ericsson-and-telefonica-demo-quantum-safe-5g-roaming/"
     },
     {
+      "text": "**Vodafone trials next step autonomous** - (totaltele.com) Vodafone trials next step for autonomous ‘RoboRAN’",
+      "url": "https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/"
+    },
+    {
       "text": "**Ericsson signs hyperscaler agreements deliver** - (rcrwireless.com) Ericsson signs hyperscaler agreements to deliver network and compute infrastructure",
       "url": "https://rcrwireless.com/20261221/ai/ericsson-hyperscaler-infrastructure"
     },
     {
-      "text": "**vRAN has its moment Samsung** - (rcrwireless.com) vRAN has its moment as Samsung pushes CPU economics with Verizon, KDDI",
-      "url": "https://rcrwireless.com/20261217/network-infrastructure/vran-has-its-moment-as-samsung-pushes-cpu-economics-with-verizon-kddi"
+      "text": "**Eight key takeaways T&M market** - (rcrwireless.com) Eight key takeaways from the T&M market’s fourth quarter (Part 2)",
+      "url": "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2"
     },
     {
-      "text": "**Telcos missing sales microagents Reader** - (rcrwireless.com) Telcos’ missing sales microagents (Reader Forum)",
-      "url": "https://rcrwireless.com/20261218/reader-forum/telcos-missing-sales-microagents-reader-forum"
+      "text": "**Eight key takeaways T&M market** - (rcrwireless.com) Eight key takeaways from the T&M market’s fourth quarter (Part 1)",
+      "url": "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://totaltele.com/ericsson-and-telefonica-demo-quantum-safe-5g-roaming/",
+    "https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/",
     "https://rcrwireless.com/20261221/ai/ericsson-hyperscaler-infrastructure",
-    "https://rcrwireless.com/20261217/network-infrastructure/vran-has-its-moment-as-samsung-pushes-cpu-economics-with-verizon-kddi",
-    "https://rcrwireless.com/20261218/reader-forum/telcos-missing-sales-microagents-reader-forum"
+    "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2",
+    "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1"
   ],
   "note": "fallback (summary generation error)"
 }

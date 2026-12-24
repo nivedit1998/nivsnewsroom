@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-23T15:54:29.677Z",
+  "generatedAt": "2026-12-24T15:47:59.030Z",
   "bullets": [
     {
-      "text": "**Meta glasslighting me smart glasses** - (theverge.com) Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+      "text": "**Dutch court bans sale Meta** - (techcrunch.com) Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
     },
     {
       "text": "**Massive AT&T data breach cost** - (9to5mac.com) Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
       "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/"
     },
     {
-      "text": "**year wearables got creepy** - (theverge.com) The year wearables got creepy",
-      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap"
+      "text": "**Palo Alto Networks acquire Terra** - (techcrunch.com) Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
     },
     {
-      "text": "**Proton takes Google Translate privacy-focused** - (techcrunch.com) Proton takes on Google Translate with a privacy-focused translation service",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+      "text": "**Friend s 999 Monthly AI** - (cnet.com) Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
+      "url": "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/"
     },
     {
-      "text": "**Indian nonprofit asks competition regulator** - (techcrunch.com) Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      "text": "**Meta employees knew AI answers** - (theverge.com) Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
     "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
-    "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-    "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-    "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
   ],
   "note": "fallback (summary generation error)"
 }

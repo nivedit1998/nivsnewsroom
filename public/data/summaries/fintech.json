@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T15:54:45.671Z",
+  "generatedAt": "2026-12-24T15:48:15.909Z",
   "bullets": [
     {
-      "text": "**SettleMint CMA sign MoU bring** - (thefintechtimes.com) SettleMint and CMA sign MoU to bring tokenisation to 60+ central banks",
-      "url": "https://thefintechtimes.com/crypto-digital-assets/settlemint-and-cma-sign-mou-bring-tokenisation-60-central-banks"
+      "text": "**TrueLayer connects UK bank accounts** - (thefintechtimes.com) TrueLayer connects UK bank accounts to Claude via open banking",
+      "url": "https://thefintechtimes.com/ai-ml/truelayer-connects-uk-bank-accounts-claude-open-banking"
     },
     {
       "text": "**Bybit Pay introduces crypto bill** - (finextra.com) Bybit Pay introduces crypto bill payments in selected LATAM markets",
@@ -14,27 +14,27 @@
       "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/"
     },
     {
-      "text": "**MoonPay launches MoonPay Cards offering** - (finextra.com) MoonPay launches MoonPay Cards, offering stablecoin payments",
-      "url": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments"
+      "text": "**Allwyn adds Apple Pay National** - (thefintechtimes.com) Allwyn adds Apple Pay to National Lottery for UK first",
+      "url": "https://thefintechtimes.com/payments/allwyn-adds-apple-pay-national-lottery-uk-first"
     },
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
     }
   ],
-  "inputHash": "063443738f3776d0e3608347384a227dd596a6d3ae01609ff37dd5e6911eade5",
+  "inputHash": "a38be66b03112923ca4a256644f24dffd4d96c7ffea84bf313cfc09783d628e6",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/crypto-digital-assets/settlemint-and-cma-sign-mou-bring-tokenisation-60-central-banks",
+    "https://thefintechtimes.com/ai-ml/truelayer-connects-uk-bank-accounts-claude-open-banking",
     "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets",
     "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/",
-    "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments",
+    "https://thefintechtimes.com/payments/allwyn-adds-apple-pay-national-lottery-uk-first",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-    "https://thefintechtimes.com/fintech/finom-secures-300m-cvf-extension-arr-crosses-eur100m",
-    "https://thefintechtimes.com/payments/feedzais-tejal-kaur-what-psr-asks-europes-banks",
+    "https://thefintechtimes.com/insurance/adaptive-insurances-mike-gulla-parametrics-honest-test",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
     "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
+    "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase",
     "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/"
   ],
   "note": "fallback (summary generation error)"
