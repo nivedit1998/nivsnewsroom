@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-24T15:48:22.811Z",
+  "generatedAt": "2026-12-25T15:53:10.480Z",
   "bullets": [
-    {
-      "text": "**Everyday agentic AI How Sage** - (sage.com) Everyday agentic AI: How Sage is reshaping the future of accounting with MTD",
-      "url": "https://www.sage.com/en-gb/blog/agentic-ai-in-practice-how-sage-is-reshaping-the-future-of-accounting-with-mtd/"
-    },
     {
       "text": "**Sage x Checkatrade Why Making** - (sage.com) Sage x Checkatrade: Why Making Tax Digital for Income Tax is cutting admin for sole traders",
       "url": "https://www.sage.com/en-gb/blog/sage-x-checkatrade-why-making-tax-digital-for-income-tax-is-cutting-admin-for-sole-traders/"
+    },
+    {
+      "text": "**How Oak Sure Construction moved** - (sage.com) How Oak Sure Construction moved beyond spreadsheets to simplify bookkeeping",
+      "url": "https://www.sage.com/en-gb/blog/oak-sure-construction/"
+    },
+    {
+      "text": "**Why Making Tax Digital Income** - (sage.com) Why Making Tax Digital for Income Tax makes life easier for your business",
+      "url": "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/"
     },
     {
       "text": "**Making Tax Digital checklist complete** - (sage.com) Making Tax Digital checklist: complete MTD for VAT guide",
       "url": "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/"
     },
     {
-      "text": "**Tax season without burnout How** - (sage.com) Tax season without burnout: How to protect your weekends",
-      "url": "https://www.sage.com/en-gb/blog/acccountant-tax-season-without-burnout/"
-    },
-    {
-      "text": "**Why Making Tax Digital Income** - (sage.com) Why Making Tax Digital for Income Tax makes life easier for your business",
-      "url": "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/"
+      "text": "**Self-employed Here s why digital** - (sage.com) Self-employed? Here’s why digital record-keeping saves time",
+      "url": "https://www.sage.com/en-gb/blog/digital-record-keeping-save-time-self-employed/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.sage.com/en-gb/blog/agentic-ai-in-practice-how-sage-is-reshaping-the-future-of-accounting-with-mtd/",
     "https://www.sage.com/en-gb/blog/sage-x-checkatrade-why-making-tax-digital-for-income-tax-is-cutting-admin-for-sole-traders/",
+    "https://www.sage.com/en-gb/blog/oak-sure-construction/",
+    "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/",
     "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/",
-    "https://www.sage.com/en-gb/blog/acccountant-tax-season-without-burnout/",
-    "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/"
+    "https://www.sage.com/en-gb/blog/digital-record-keeping-save-time-self-employed/"
   ],
   "note": "fallback (summary generation error)"
 }
