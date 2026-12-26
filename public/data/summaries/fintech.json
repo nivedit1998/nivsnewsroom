@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-25T15:53:05.064Z",
+  "generatedAt": "2026-12-26T15:01:10.730Z",
   "bullets": [
-    {
-      "text": "**Blaaiz acquires Knit bring stablecoin** - (thefintechtimes.com) Blaaiz acquires Knit to bring stablecoin settlement in-house",
-      "url": "https://thefintechtimes.com/payments/blaaiz-acquires-knit-bring-stablecoin-settlement-house"
-    },
-    {
-      "text": "**Extended Circle agree 7 5m** - (thefintechtimes.com) Extended and Circle agree $7.5m XTEN purchase over two years",
-      "url": "https://thefintechtimes.com/crypto-digital-assets/extended-and-circle-agree-75m-xten-purchase-over-two-years"
-    },
-    {
-      "text": "**FAB becomes first MENA bank** - (thefintechtimes.com) FAB becomes first MENA bank to issue Panda bond in China",
-      "url": "https://thefintechtimes.com/banking/fab-becomes-first-mena-bank-issue-panda-bond-china"
-    },
     {
       "text": "**Bybit Pay introduces crypto bill** - (finextra.com) Bybit Pay introduces crypto bill payments in selected LATAM markets",
       "url": "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets"
@@ -20,18 +8,30 @@
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
+    },
+    {
+      "text": "**Factorial acquires Kenjo Agyn deepen** - (thefintechtimes.com) Factorial acquires Kenjo and Agyn to deepen German AI push",
+      "url": "https://thefintechtimes.com/ai-ml/factorial-acquires-kenjo-and-agyn-deepen-german-ai-push"
+    },
+    {
+      "text": "**Mews fintech chief We re** - (thefintechtimes.com) Mews fintech chief: 'We're an e-money institution, not a bank'",
+      "url": "https://thefintechtimes.com/payments/mews-fintech-chief-were-e-money-institution-not-bank"
+    },
+    {
+      "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
+      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
     }
   ],
-  "inputHash": "e5e7ceef2e04637597090b289728f5e522331b4f351fa90794042c3d9c40c9ae",
+  "inputHash": "54122826bd52d21c5bc4abcbaa0862801294f659b0b54f56f670bae119018cb8",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/payments/blaaiz-acquires-knit-bring-stablecoin-settlement-house",
-    "https://thefintechtimes.com/crypto-digital-assets/extended-and-circle-agree-75m-xten-purchase-over-two-years",
-    "https://thefintechtimes.com/banking/fab-becomes-first-mena-bank-issue-panda-bond-china",
     "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+    "https://thefintechtimes.com/ai-ml/factorial-acquires-kenjo-and-agyn-deepen-german-ai-push",
+    "https://thefintechtimes.com/payments/mews-fintech-chief-were-e-money-institution-not-bank",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
+    "https://thefintechtimes.com/lending/creditspring-lends-record-ps486m-2026-53-tenth-anniversary",
     "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
     "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase",
     "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/",

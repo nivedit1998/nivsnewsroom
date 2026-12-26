@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-25T15:53:10.480Z",
+  "generatedAt": "2026-12-26T15:01:17.746Z",
   "bullets": [
     {
       "text": "**Sage x Checkatrade Why Making** - (sage.com) Sage x Checkatrade: Why Making Tax Digital for Income Tax is cutting admin for sole traders",
       "url": "https://www.sage.com/en-gb/blog/sage-x-checkatrade-why-making-tax-digital-for-income-tax-is-cutting-admin-for-sole-traders/"
     },
     {
-      "text": "**How Oak Sure Construction moved** - (sage.com) How Oak Sure Construction moved beyond spreadsheets to simplify bookkeeping",
-      "url": "https://www.sage.com/en-gb/blog/oak-sure-construction/"
+      "text": "**Making Tax Digital checklist complete** - (sage.com) Making Tax Digital checklist: complete MTD for VAT guide",
+      "url": "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/"
     },
     {
       "text": "**Why Making Tax Digital Income** - (sage.com) Why Making Tax Digital for Income Tax makes life easier for your business",
       "url": "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/"
     },
     {
-      "text": "**Making Tax Digital checklist complete** - (sage.com) Making Tax Digital checklist: complete MTD for VAT guide",
-      "url": "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/"
+      "text": "**How Oak Sure Construction moved** - (sage.com) How Oak Sure Construction moved beyond spreadsheets to simplify bookkeeping",
+      "url": "https://www.sage.com/en-gb/blog/oak-sure-construction/"
     },
     {
       "text": "**Self-employed Here s why digital** - (sage.com) Self-employed? Here’s why digital record-keeping saves time",
@@ -26,9 +26,9 @@
   "scoringVersion": "insights-v2",
   "contextUrls": [
     "https://www.sage.com/en-gb/blog/sage-x-checkatrade-why-making-tax-digital-for-income-tax-is-cutting-admin-for-sole-traders/",
-    "https://www.sage.com/en-gb/blog/oak-sure-construction/",
-    "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/",
     "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/",
+    "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/",
+    "https://www.sage.com/en-gb/blog/oak-sure-construction/",
     "https://www.sage.com/en-gb/blog/digital-record-keeping-save-time-self-employed/"
   ],
   "note": "fallback (summary generation error)"
