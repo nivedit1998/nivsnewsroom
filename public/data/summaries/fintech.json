@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-27T15:30:16.708Z",
+  "generatedAt": "2026-12-28T19:17:23.658Z",
   "bullets": [
-    {
-      "text": "**Mosta Reap take stablecoin business** - (thefintechtimes.com) Mosta and Reap take stablecoin business cards to 160 countries",
-      "url": "https://thefintechtimes.com/payments/mosta-and-reap-take-stablecoin-business-cards-160-countries"
-    },
-    {
-      "text": "**Helios Consortium secures 65 6** - (thefintechtimes.com) Helios Consortium secures 65.6% of CAB Payments in final offer",
-      "url": "https://thefintechtimes.com/payments/helios-consortium-secures-656-cab-payments-final-offer"
-    },
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
@@ -20,18 +12,26 @@
     {
       "text": "**Rapid growth exposes weaknesses significant** - (fca.org.uk) Rapid growth exposes weaknesses and significant poor practices in the claims management market",
       "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market"
+    },
+    {
+      "text": "**BCG AI users five times** - (thefintechtimes.com) BCG: AI users are five times more likely to switch banks",
+      "url": "https://thefintechtimes.com/banking/bcg-ai-users-are-five-times-more-likely-switch-banks"
+    },
+    {
+      "text": "**UK Finance forecasts 23 remortgage** - (thefintechtimes.com) UK Finance forecasts 23% remortgage surge as purchases fall in 2027",
+      "url": "https://thefintechtimes.com/lending/uk-finance-forecasts-23-remortgage-surge-purchases-fall-2027"
     }
   ],
-  "inputHash": "3c906156f524fafb2ae3448473e4aceddf4851c9787cb23bc533c9804d0d06de",
+  "inputHash": "6188b7eadfbe07a061a784549a4f3d43857c575fb19a82e0b66d00b96f651ca9",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/payments/mosta-and-reap-take-stablecoin-business-cards-160-countries",
-    "https://thefintechtimes.com/payments/helios-consortium-secures-656-cab-payments-final-offer",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
     "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets",
     "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-    "https://thefintechtimes.com/payments/mews-fintech-chief-were-e-money-institution-not-bank",
+    "https://thefintechtimes.com/banking/bcg-ai-users-are-five-times-more-likely-switch-banks",
+    "https://thefintechtimes.com/lending/uk-finance-forecasts-23-remortgage-surge-purchases-fall-2027",
+    "https://thefintechtimes.com/regulation/compliance-has-happen-money-moves",
     "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
     "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase",
     "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/",
