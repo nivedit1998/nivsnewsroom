@@ -1,17 +1,9 @@
 {
-  "generatedAt": "2026-12-28T19:17:16.303Z",
+  "generatedAt": "2026-12-29T16:40:40.832Z",
   "bullets": [
-    {
-      "text": "**Ericsson Telefonica demo quantum-safe 5G** - (totaltele.com) Ericsson and Telefonica demo quantum-safe 5G roaming",
-      "url": "https://totaltele.com/ericsson-and-telefonica-demo-quantum-safe-5g-roaming/"
-    },
     {
       "text": "**Vodafone trials next step autonomous** - (totaltele.com) Vodafone trials next step for autonomous ‘RoboRAN’",
       "url": "https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/"
-    },
-    {
-      "text": "**Ericsson signs hyperscaler agreements deliver** - (rcrwireless.com) Ericsson signs hyperscaler agreements to deliver network and compute infrastructure",
-      "url": "https://rcrwireless.com/20261221/ai/ericsson-hyperscaler-infrastructure"
     },
     {
       "text": "**Eight key takeaways T&M market** - (rcrwireless.com) Eight key takeaways from the T&M market’s fourth quarter (Part 2)",
@@ -20,16 +12,19 @@
     {
       "text": "**Eight key takeaways T&M market** - (rcrwireless.com) Eight key takeaways from the T&M market’s fourth quarter (Part 1)",
       "url": "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1"
+    },
+    {
+      "text": "**Let s Get Digital Wrapped** - (rcrwireless.com) Let’s Get Digital Wrapped 2026",
+      "url": "https://rcrwireless.com/20261229/podcast/lets-get-digital-wrapped-2026"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://totaltele.com/ericsson-and-telefonica-demo-quantum-safe-5g-roaming/",
     "https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/",
-    "https://rcrwireless.com/20261221/ai/ericsson-hyperscaler-infrastructure",
     "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2",
-    "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1"
+    "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1",
+    "https://rcrwireless.com/20261229/podcast/lets-get-digital-wrapped-2026"
   ],
   "note": "fallback (summary generation error)"
 }
