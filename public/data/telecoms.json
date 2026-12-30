@@ -1,34 +1,5 @@
 [
   {
-    "title": "Vodafone trials next step for autonomous ‘RoboRAN’",
-    "url": "https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/",
-    "publishedAt": "2026-12-23T16:02:02.000+00:00",
-    "source": "totaltele.com",
-    "snippet": "The Athens trial supports Vodafone’s vision of a network that anticipates demand and adapts as conditions change, wherever customers need connectivity. The post Vodafone trials next step for autonomous ‘RoboRAN’ appeared first on Total Telecom.",
-    "fullText": "Press Release\n\nThe Athens trial supports Vodafone’s vision of a network that anticipates demand and adapts as conditions change, wherever customers need connectivity.\n\nVodafone successfully used physical AI technology at a mobile site in Athens, Greece, to instantly reshape 4G and 5G coverage autonomously, focusing the signal where customers needed it most along a busy street.\n\nThe four-month trial is an industry-first, using a new generation of passive antennas which can not only “rotate” the coverage areas, but also change the “shape” of the coverage area itself. It brings Vodafone closer to its goal of adjusting mobile coverage across one or more masts instantly and precisely as demand changes, for example when crowds gather for a Christmas lights switch-on or a seasonal market.\n\nToday, adjusting an antenna can take weeks or months if it requires planning permission, agreements with site owners, road closures for heavy equipment, or suitable weather conditions for crews to work safely.\n\nServing large crowds\n\nAt a single mobile network site on Vasilissis Sofias Avenue, three antennas reshaped their coverage automatically based on remote commands from Vodafone engineers who used anonymised, aggregated data to show where customers were using their devices. The three-kilometre avenue passes the Greek parliament and draws large crowds to its hotels and museums.\n\nAI orchestration software using Vodafone’s own algorithm and hosted securely in its core network could automate the entire process in the future, although for this test, the company focussed on the automation capabilities of the radio antenna. Vodafone requires human oversight of every network change, regardless of the level of automation.\n\nNetwork transformation\n\nFrancisco ‘Paco’ Martin Pignatelli, Director of Mobile Access Engineering, Vodafone, said: “The positive test results of this new technology supports Vodafone’s wider network transformation. We are creating a network that increasingly anticipates, adapts and brings intelligence and automation into our customers’ everyday life whether they are in a busy street in Athens or at home in a remote village in the UK.”\n\nThe proof-of-concept forms part of Vodafone’s move towards intelligent connectivity, in which networks adapt as demand shifts rather than waiting for engineers to visit a site. It is part of a wider trend towards networks that anticipate and resolve issues, supported by business operations where intelligent systems coordinate seamlessly with human expertise authorising any changes.\n\nRoboRAN II\n\nThe trial follows a complementary pilot dubbed ‘RoboRAN’ in Albania earlier this year in which Vodafone used AI to direct a robotic arm to adjust an antenna without human intervention. In the Athens test, Vodafone was able to dispense with the heavy robotic arm by manipulating small connected “dipoles” (each 5 cm-10 cm) enclosed within the antenna to alter the mobile coverage area.\n\nVodafone reported a 5% to 10% increase in average throughput at the mobile site during some configurations it tested. The passive antennas in the Athens trial operated using low spectrum bands which are designed to cover wider areas.\n\nVodafone is committed to bringing automated antenna control into an open standards-based platform for managing the radio access network (RAN), the part of the mobile network that connects devices to antennas. Antenna digitalisation, combined with AI-powered RAN automation, is a major step towards fully autonomous, self-adapting networks.",
-    "excerpt": "Press Release\n\nThe Athens trial supports Vodafone’s vision of a network that anticipates demand and adapts as conditions change, wherever customers need connectivity.",
-    "score": 4.25,
-    "groupSize": 1,
-    "tags": [
-      "uk"
-    ],
-    "scoringVersion": "insights-v2",
-    "scoreBreakdown": {
-      "topicFit": 0.8,
-      "impact": 0.35,
-      "practicalValue": 0.75,
-      "novelty": 0.6,
-      "recency": 0.35758698125,
-      "authority": 0.1,
-      "ukRelevance": 0.29272727272727267,
-      "crossSource": 0,
-      "penalties": 0,
-      "scoringVersion": "insights-v2",
-      "groupSize": 1,
-      "distinctSourceCount": 1
-    }
-  },
-  {
     "title": "Eight key takeaways from the T&M market’s fourth quarter (Part 2)",
     "url": "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2",
     "publishedAt": "2026-12-24T07:14:58.000+00:00",
@@ -36,7 +7,7 @@
     "snippet": "PART 2: The test and measurement sector has seen a very busy 2026, driven by developments across multiple industries—most prominently, related to artificial intelligence, from semiconductor testing, to systems and…",
     "fullText": "",
     "excerpt": "",
-    "score": 1.832,
+    "score": 1.744,
     "groupSize": 1,
     "tags": [
       "uk"
@@ -47,7 +18,7 @@
       "impact": 0,
       "practicalValue": 0,
       "novelty": 0,
-      "recency": 0.414645309375,
+      "recency": 0.325920846875,
       "authority": 0.125,
       "ukRelevance": 0.29272727272727267,
       "crossSource": 0,
@@ -65,7 +36,7 @@
     "snippet": "Test and measurement companies are seeing strong growth, driven by hyperscalers and AI The test and measurement sector has seen a very busy 2026, driven by developments across multiple industries—most…",
     "fullText": "",
     "excerpt": "",
-    "score": 1.832,
+    "score": 1.744,
     "groupSize": 1,
     "tags": [
       "uk"
@@ -76,7 +47,7 @@
       "impact": 0,
       "practicalValue": 0,
       "novelty": 0,
-      "recency": 0.41454218333333337,
+      "recency": 0.3258177208333334,
       "authority": 0.125,
       "ukRelevance": 0.29272727272727267,
       "crossSource": 0,
@@ -105,7 +76,7 @@
       "impact": 0,
       "practicalValue": 0,
       "novelty": 0,
-      "recency": 0.8824598947916666,
+      "recency": 0.79373543125,
       "authority": 0.125,
       "ukRelevance": 0,
       "crossSource": 0,

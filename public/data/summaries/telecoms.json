@@ -1,10 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:40:40.832Z",
+  "generatedAt": "2026-12-30T16:20:16.052Z",
   "bullets": [
-    {
-      "text": "**Vodafone trials next step autonomous** - (totaltele.com) Vodafone trials next step for autonomous ‘RoboRAN’",
-      "url": "https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/"
-    },
     {
       "text": "**Eight key takeaways T&M market** - (rcrwireless.com) Eight key takeaways from the T&M market’s fourth quarter (Part 2)",
       "url": "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2"
@@ -21,7 +17,6 @@
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/",
     "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2",
     "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1",
     "https://rcrwireless.com/20261229/podcast/lets-get-digital-wrapped-2026"
