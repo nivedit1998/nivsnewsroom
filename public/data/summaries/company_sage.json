@@ -1,35 +1,15 @@
 {
-  "generatedAt": "2026-12-27T15:30:23.089Z",
+  "generatedAt": "2026-12-31T16:36:30.209Z",
   "bullets": [
     {
-      "text": "**Sage x Checkatrade Why Making** - (sage.com) Sage x Checkatrade: Why Making Tax Digital for Income Tax is cutting admin for sole traders",
-      "url": "https://www.sage.com/en-gb/blog/sage-x-checkatrade-why-making-tax-digital-for-income-tax-is-cutting-admin-for-sole-traders/"
-    },
-    {
-      "text": "**Making Tax Digital checklist complete** - (sage.com) Making Tax Digital checklist: complete MTD for VAT guide",
-      "url": "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/"
-    },
-    {
-      "text": "**Why Making Tax Digital Income** - (sage.com) Why Making Tax Digital for Income Tax makes life easier for your business",
-      "url": "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/"
-    },
-    {
-      "text": "**How Oak Sure Construction moved** - (sage.com) How Oak Sure Construction moved beyond spreadsheets to simplify bookkeeping",
-      "url": "https://www.sage.com/en-gb/blog/oak-sure-construction/"
-    },
-    {
-      "text": "**Self-employed Here s why digital** - (sage.com) Self-employed? Here’s why digital record-keeping saves time",
-      "url": "https://www.sage.com/en-gb/blog/digital-record-keeping-save-time-self-employed/"
+      "text": "**Missed Self Assessment deadline Here** - (sage.com) Missed the Self Assessment deadline? Here’s what you need to do",
+      "url": "https://www.sage.com/en-gb/blog/missed-the-self-assessment-deadline-heres-what-you-need-to-do/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.sage.com/en-gb/blog/sage-x-checkatrade-why-making-tax-digital-for-income-tax-is-cutting-admin-for-sole-traders/",
-    "https://www.sage.com/en-gb/blog/making-tax-digital-checklist/",
-    "https://www.sage.com/en-gb/blog/mtd-income-tax-life-easier-business/",
-    "https://www.sage.com/en-gb/blog/oak-sure-construction/",
-    "https://www.sage.com/en-gb/blog/digital-record-keeping-save-time-self-employed/"
+    "https://www.sage.com/en-gb/blog/missed-the-self-assessment-deadline-heres-what-you-need-to-do/"
   ],
   "note": "fallback (summary generation error)"
 }

@@ -1,41 +1,38 @@
 {
-  "generatedAt": "2026-12-30T16:20:21.660Z",
+  "generatedAt": "2026-12-31T16:36:24.157Z",
   "bullets": [
     {
-      "text": "**Guidewire acquires London insurtech hyperexponential** - (thefintechtimes.com) Guidewire acquires London insurtech hyperexponential for $2.1bn",
-      "url": "https://thefintechtimes.com/insurance/guidewire-acquires-london-insurtech-hyperexponential-21bn"
-    },
-    {
-      "text": "**Credit Constraints Push Shoppers Toward** - (pymnts.com) Credit Constraints Push Shoppers Toward BNPL First",
-      "url": "https://www.pymnts.com/bnpl/2026/credit-constraints-push-shoppers-toward-bnpl-first/"
-    },
-    {
-      "text": "**Scan Pay Pay10 s Push** - (thefintechtimes.com) Scan and Pay: Pay10’s Push to Simplify SME Payments",
-      "url": "https://thefintechtimes.com/fintech/scan-and-pay-pay10s-push-simplify-sme-payments"
+      "text": "**Avaloq Democratizing Wealth Management Digital** - (thefintechtimes.com) Avaloq on Democratizing Wealth Management with Digital Assets and AI",
+      "url": "https://thefintechtimes.com/fintech/avaloq-democratizing-wealth-management-digital-assets-and-ai"
     },
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
     },
     {
-      "text": "**FinTechs Turn Their In-House AI** - (pymnts.com) FinTechs Turn Their In-House AI Tools Into New Products",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fintechs-turn-in-house-ai-tools-into-new-products/"
+      "text": "**Nayax partners OTP s SimplePay** - (thefintechtimes.com) Nayax partners with OTP's SimplePay for unattended payments in Hungary",
+      "url": "https://thefintechtimes.com/payments/nayax-partners-otps-simplepay-unattended-payments-hungary"
+    },
+    {
+      "text": "**PragmaGO Nexi Croatia launch merchant** - (thefintechtimes.com) PragmaGO and Nexi Croatia launch merchant cash advance for SMEs",
+      "url": "https://thefintechtimes.com/lending/pragmago-and-nexi-croatia-launch-merchant-cash-advance-smes"
+    },
+    {
+      "text": "**Raymond Fieldhouse pleads guilty laundering** - (fca.org.uk) Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims",
+      "url": "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims"
     }
   ],
-  "inputHash": "fa8bc6fa2ec045fae4aee91ff3e32a9631d4101854920ade07d6602eb44304cf",
+  "inputHash": "146e413d4b8ee1c059be63be3d573cfa43a3ad8573826ca88d6999827338aec1",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/insurance/guidewire-acquires-london-insurtech-hyperexponential-21bn",
-    "https://www.pymnts.com/bnpl/2026/credit-constraints-push-shoppers-toward-bnpl-first/",
-    "https://thefintechtimes.com/fintech/scan-and-pay-pay10s-push-simplify-sme-payments",
+    "https://thefintechtimes.com/fintech/avaloq-democratizing-wealth-management-digital-assets-and-ai",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-    "https://www.pymnts.com/news/artificial-intelligence/2026/fintechs-turn-in-house-ai-tools-into-new-products/",
-    "https://www.pymnts.com/subscriptions/2026/payment-credentials-are-becoming-the-subscription-economys-growth-lever/",
-    "https://thefintechtimes.com/regulation/newcomer-paradox-financial-crime-innovates-fast-banks-buy-slow",
-    "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026",
+    "https://thefintechtimes.com/payments/nayax-partners-otps-simplepay-unattended-payments-hungary",
+    "https://thefintechtimes.com/lending/pragmago-and-nexi-croatia-launch-merchant-cash-advance-smes",
     "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
-    "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase"
+    "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026",
+    "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited"
   ],
   "note": "fallback (summary generation error)"
 }

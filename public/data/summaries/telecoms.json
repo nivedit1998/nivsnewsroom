@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-30T16:20:16.052Z",
+  "generatedAt": "2026-12-31T16:36:18.367Z",
   "bullets": [
-    {
-      "text": "**Eight key takeaways T&M market** - (rcrwireless.com) Eight key takeaways from the T&M market’s fourth quarter (Part 2)",
-      "url": "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2"
-    },
-    {
-      "text": "**Eight key takeaways T&M market** - (rcrwireless.com) Eight key takeaways from the T&M market’s fourth quarter (Part 1)",
-      "url": "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1"
-    },
     {
       "text": "**Let s Get Digital Wrapped** - (rcrwireless.com) Let’s Get Digital Wrapped 2026",
       "url": "https://rcrwireless.com/20261229/podcast/lets-get-digital-wrapped-2026"
@@ -17,8 +9,6 @@
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2",
-    "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1",
     "https://rcrwireless.com/20261229/podcast/lets-get-digital-wrapped-2026"
   ],
   "note": "fallback (summary generation error)"
