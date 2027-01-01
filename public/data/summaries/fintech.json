@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-31T16:36:24.157Z",
+  "generatedAt": "2027-01-01T16:50:57.649Z",
   "bullets": [
     {
-      "text": "**Avaloq Democratizing Wealth Management Digital** - (thefintechtimes.com) Avaloq on Democratizing Wealth Management with Digital Assets and AI",
-      "url": "https://thefintechtimes.com/fintech/avaloq-democratizing-wealth-management-digital-assets-and-ai"
+      "text": "**Ecommpay CCO recaps 2026 s** - (thefintechtimes.com) Ecommpay CCO recaps 2026's landmark payments regulation",
+      "url": "https://thefintechtimes.com/payments/ecommpay-cco-recaps-2026s-landmark-payments-regulation"
+    },
+    {
+      "text": "**Fasqon secures 1m anchor investment** - (thefintechtimes.com) Fasqon secures €1m anchor investment for AI-native neobank launch",
+      "url": "https://thefintechtimes.com/banking/fasqon-secures-eur1m-anchor-investment-ai-native-neobank-launch"
+    },
+    {
+      "text": "**ASB Capital wins first Qatar** - (thefintechtimes.com) ASB Capital wins first Qatar mandate on QIB's $500m Sukuk",
+      "url": "https://thefintechtimes.com/crypto-digital-assets/asb-capital-wins-first-qatar-mandate-qibs-500m-sukuk"
     },
     {
       "text": "**FCA confirms changes help widen** - (fca.org.uk) FCA confirms changes to help widen access to home ownership",
       "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
     },
     {
-      "text": "**Nayax partners OTP s SimplePay** - (thefintechtimes.com) Nayax partners with OTP's SimplePay for unattended payments in Hungary",
-      "url": "https://thefintechtimes.com/payments/nayax-partners-otps-simplepay-unattended-payments-hungary"
-    },
-    {
-      "text": "**PragmaGO Nexi Croatia launch merchant** - (thefintechtimes.com) PragmaGO and Nexi Croatia launch merchant cash advance for SMEs",
-      "url": "https://thefintechtimes.com/lending/pragmago-and-nexi-croatia-launch-merchant-cash-advance-smes"
-    },
-    {
       "text": "**Raymond Fieldhouse pleads guilty laundering** - (fca.org.uk) Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims",
       "url": "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims"
     }
   ],
-  "inputHash": "146e413d4b8ee1c059be63be3d573cfa43a3ad8573826ca88d6999827338aec1",
+  "inputHash": "0b3d1c31e6fe87841e474eaec10be064ff2b81b92ed55bf93b75960df91e985a",
   "promptVersion": "fintech-insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://thefintechtimes.com/fintech/avaloq-democratizing-wealth-management-digital-assets-and-ai",
+    "https://thefintechtimes.com/payments/ecommpay-cco-recaps-2026s-landmark-payments-regulation",
+    "https://thefintechtimes.com/banking/fasqon-secures-eur1m-anchor-investment-ai-native-neobank-launch",
+    "https://thefintechtimes.com/crypto-digital-assets/asb-capital-wins-first-qatar-mandate-qibs-500m-sukuk",
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-    "https://thefintechtimes.com/payments/nayax-partners-otps-simplepay-unattended-payments-hungary",
-    "https://thefintechtimes.com/lending/pragmago-and-nexi-croatia-launch-merchant-cash-advance-smes",
     "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
     "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026",
     "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited"

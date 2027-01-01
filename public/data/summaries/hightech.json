@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-31T16:36:09.075Z",
+  "generatedAt": "2027-01-01T16:50:45.787Z",
   "bullets": [
     {
-      "text": "**Google s Gemini AI code** - (theverge.com) Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      "text": "**Plaud discloses data breach says** - (9to5mac.com) Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+      "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+    },
+    {
+      "text": "**Plaud says data breach compromised** - (9to5google.com) Plaud says data breach compromised user recordings and AI transcripts",
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"
     },
     {
       "text": "**Disney Leaned Hard Into AI** - (cnet.com) Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?",
@@ -14,22 +18,18 @@
       "url": "https://www.cnet.com/tech/bots-buying-from-bots-next-internet-ai-agents/"
     },
     {
-      "text": "**AI s gift workers 2027** - (techcrunch.com) AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-    },
-    {
-      "text": "**year AI hacked it all** - (theverge.com) The year AI hacked it all",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+      "text": "**Security Bite Apple threat landscape** - (9to5mac.com) Security Bite: Apple threat landscape review (December)",
+      "url": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/"
     }
   ],
   "promptVersion": "insights-v2",
   "scoringVersion": "insights-v2",
   "contextUrls": [
-    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+    "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
     "https://www.cnet.com/tech/disney-ai-robots-2026-what-next/",
     "https://www.cnet.com/tech/bots-buying-from-bots-next-internet-ai-agents/",
-    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/"
   ],
   "note": "fallback (summary generation error)"
 }
